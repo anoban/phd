@@ -1,0 +1,1302 @@
+binominal,F01286,F01287,F01289,F01290,reconciled_state,source,synonyms
+Abies alba,Abies,alba,Pinaceae,Pinales,EcM,FRED4,"['Pinus alba', 'Pinus abies var. pectinata', 'Pinus picea', 'Picea pectinata']"
+Abies nephrolepis,Abies,nephrolepis,Pinaceae,Pinales,EcM,FRED4,"['Abies veitchii var. nephrolepis', 'Abies sibirica var. nephrolepis', 'Pinus nephrolepis']"
+Acacia auriculiformis,Acacia,auriculiformis,Fabaceae,Fabales,AM,FRED4,['Racosperma auriculiforme']
+Acacia crassicarpa,Acacia,crassicarpa,Fabaceae,Fabales,EcMAM,FRED4,['Racosperma crassicarpum']
+Acacia mangium,Acacia,mangium,Fabaceae,Fabales,EcMAM,FRED4,['Racosperma mangium']
+Acer barbinerve,Acer,barbinerve,Sapindaceae,Sapindales,AM,FRED4,['Acer diabolicum subsp. barbinerve']
+Acer campbellii,Acer,campbellii,Sapindaceae,Sapindales,AM,FRED4,
+Acer campestre,Acer,campestre,Sapindaceae,Sapindales,AM,FRED4,['Euacer campestre']
+Acer caudatum,Acer,caudatum,Sapindaceae,Sapindales,EcMAM,FRED4,
+Acer coriaceifolium,Acer,coriaceifolium,Sapindaceae,Sapindales,AM,FRED4,
+Acer davidii,Acer,davidii,Sapindaceae,Sapindales,AM,FRED4,['Acer sikkimense subsp. davidii']
+Acer fabri,Acer,fabri,Sapindaceae,Sapindales,AM,FRED4,
+Acer laurinum,Acer,laurinum,Sapindaceae,Sapindales,,,
+Acer negundo,Acer,negundo,Sapindaceae,Sapindales,NMAM,FRED4,"['Negundo aceroides', 'Rulac negundo']"
+Acer pictum,Acer,pictum,Sapindaceae,Sapindales,EcMAM,FRED4,"['Kalopanax pictus', 'Acer lobelii subsp. pictum', 'Acer platanoides subsp. pictum']"
+Acer platanoides,Acer,platanoides,Sapindaceae,Sapindales,NMAM,FRED4,['Euacer platanoides']
+Acer pseudoplatanus,Acer,pseudoplatanus,Sapindaceae,Sapindales,NMAM,FRED4,
+Acer rubrum,Acer,rubrum,Sapindaceae,Sapindales,AM,FRED4,['Rufacer rubrum']
+Acer saccharum,Acer,saccharum,Sapindaceae,Sapindales,NMAM,FRED4,['Saccharodendron saccharum']
+Acer tataricum,Acer,tataricum,Sapindaceae,Sapindales,EcMAM,FRED4,['Euacer tataricum']
+Acer tegmentosum,Acer,tegmentosum,Sapindaceae,Sapindales,AM,FRED4,['Acer pensylvanicum var. tegmentosum']
+Acer triflorum,Acer,triflorum,Sapindaceae,Sapindales,AM,FRED4,['Crula triflora']
+Acer truncatum,Acer,truncatum,Sapindaceae,Sapindales,EcMAM,FRED4,"['Acer cappadocicum subsp. truncatum', 'Acer laetum var. truncatum', 'Acer lobelii subsp. truncatum', 'Acer pictum var. truncatum']"
+Achillea millefolium,Achillea,millefolium,Asteraceae,Asterales,NMAM,FRED4,"['Chamaemelum millefolium', 'Alitubus millefolium', 'Santolina millefolium']"
+Ackama rosifolia,Ackama,rosifolia,Cunoniaceae,Oxalidales,AM,FRED4,['Caldcluvia rosifolia']
+Acronychia pedunculata,Acronychia,pedunculata,Rutaceae,Sapindales,AM,FRED4,"['Jambolifera pedunculata', 'Cyminosma pedunculata']"
+Actaea cimicifuga,Actaea,cimicifuga,Ranunculaceae,Ranunculales,NMAM,FRED4,['Cimicifuga foetida']
+Actinidia kolomikta,Actinidia,kolomikta,Actinidiaceae,Ericales,AM,FRED4,"['Prunus kolomikta', 'Trochostigma kolomikta']"
+Actinodaphne henryi,Actinodaphne,henryi,Lauraceae,Laurales,AM,FungalRoot,
+Adenocaulon himalaicum,Adenocaulon,himalaicum,Asteraceae,Asterales,AM,FRED4,
+Adiantum pedatum,Adiantum,pedatum,Pteridaceae,Polypodiales,AM,FRED4,
+Adina metcalfii,Adina,metcalfii,Rubiaceae,Gentianales,AM,FRED4,['Pertusadina metcalfii']
+Adina pilulifera,Adina,pilulifera,Rubiaceae,Gentianales,AM,FRED4,"['Cephalanthus pilulifer', 'Nauclea pilulifera']"
+Aesculus hippocastanum,Aesculus,hippocastanum,Sapindaceae,Sapindales,AM,FRED4,['Pawia hippocastanum']
+Aesculus parviflora,Aesculus,parviflora,Sapindaceae,Sapindales,AM,FRED4,
+Afrocarpus falcatus,Afrocarpus,falcatus,Podocarpaceae,Araucariales,AM,FungalRoot,"['Taxus falcata', 'Nageia falcata', 'Podocarpus falcatus', 'Decussocarpus falcatus']"
+Agastache foeniculum,Agastache,foeniculum,Lamiaceae,Lamiales,,,"['Stachys foeniculum', 'Lophanthus foeniculum', 'Hyssopus foeniculum', 'Vleckia foeniculum']"
+Agathis australis,Agathis,australis,Araucariaceae,Araucariales,AM,FRED4,"['Dammara australis', 'Salisburyodendron australis']"
+Agathis kinabaluensis,Agathis,kinabaluensis,Araucariaceae,Araucariales,AM,FRED4,
+Agathis moorei,Agathis,moorei,Araucariaceae,Araucariales,AM,FRED4,"['Salisburyodendron moorei', 'Dammara moorei']"
+Aglaia exstipulata,Aglaia,exstipulata,Meliaceae,Sapindales,,,['Euphoria exstipulata']
+Aglaia odoratissima,Aglaia,odoratissima,Meliaceae,Sapindales,,,
+Agouticarpa curviflora,Agouticarpa,curviflora,Rubiaceae,Gentianales,AM,FRED4,['Genipa curviflora']
+Agrimonia pilosa,Agrimonia,pilosa,Rosaceae,Rosales,AM,FRED4,"['Agrimonia eupatoria var. pilosa', 'Agrimonia dahurica var. pilosa']"
+Agropyron cristatum,Agropyron,cristatum,Poaceae,Poales,AM,FRED4,"['Eremopyrum cristatum', 'Triticum cristatum', 'Costia cristata', 'Kratzmannia cristata', 'Bromus cristatus', 'Zeia cristata']"
+Agrostis capillaris,Agrostis,capillaris,Poaceae,Poales,AM,FRED4,"['Agrostis polymorpha var. capillaris', 'Trichodium capillare']"
+Agrostis scabra,Agrostis,scabra,Poaceae,Poales,AM,Maherali et. al. 2016,"['Agrostis hyemalis var. scabra', 'Agrostis laxiflora var. scabra', 'Trichodium scabrum']"
+Aidia oxyodonta,Aidia,oxyodonta,Rubiaceae,Gentianales,AM,FRED4,['Randia oxyodonta']
+Ailanthus fordii,Ailanthus,fordii,Simaroubaceae,Sapindales,,,
+Aiouea montana,Aiouea,montana,Lauraceae,Laurales,,,"['Persea montana', 'Phoebe montana', 'Cinnamomum montanum', 'Laurus montana']"
+Alangium chinense,Alangium,chinense,Cornaceae,Cornales,AM,FRED4,"['Karangolum chinense', 'Stylis chinensis', 'Stylidium chinense', 'Marlea chinensis']"
+Alchornea tiliifolia,Alchornea,tiliifolia,Euphorbiaceae,Malpighiales,AM,FRED4,['Stipellaria tiliifolia']
+Alchornea trewioides,Alchornea,trewioides,Euphorbiaceae,Malpighiales,AM,FRED4,['Stipellaria trewioides']
+Alectryon excelsus,Alectryon,excelsus,Sapindaceae,Sapindales,AM,FRED4,
+Alibertia claviflora,Alibertia,claviflora,Rubiaceae,Gentianales,AM,FRED4,"['Borojoa claviflora', 'Cordiera claviflora']"
+Alibertia edulis,Alibertia,edulis,Rubiaceae,Gentianales,AM,FRED4,"['Genipa edulis', 'Cordiera edulis', 'Gardenia edulis', 'Amaioua edulis']"
+Allantoma lineata,Allantoma,lineata,Lecythidaceae,Ericales,AM,FRED4,['Couratari lineata']
+Allium bidentatum,Allium,bidentatum,Amaryllidaceae,Asparagales,AM,FRED4,
+Allium tenuissimum,Allium,tenuissimum,Amaryllidaceae,Asparagales,AM,FRED4,
+Allium textile,Allium,textile,Amaryllidaceae,Asparagales,AM,FungalRoot,
+Allophylus abyssinicus,Allophylus,abyssinicus,Sapindaceae,Sapindales,,,['Schmidelia abyssinica']
+Allophylus cobbe,Allophylus,cobbe,Sapindaceae,Sapindales,AM,FRED4,"['Ornitrophe cobbe', 'Schmidelia cobbe', 'Toxicodendrum cobbe', 'Rhus cobbe']"
+Alniphyllum fortunei,Alniphyllum,fortunei,Styracaceae,Ericales,AM,FRED4,['Halesia fortunei']
+Alnus glutinosa,Alnus,glutinosa,Betulaceae,Fagales,EcM,FRED4,"['Betula alnus var. glutinosa', 'Betula glutinosa', 'Betula alnus subsp. glutinosa']"
+Alpinia japonica,Alpinia,japonica,Zingiberaceae,Zingiberales,AM,FRED4,"['Globba japonica', 'Languas japonica']"
+Alseis blackiana,Alseis,blackiana,Rubiaceae,Gentianales,AM,FRED4,
+Alseodaphnopsis andersonii,Alseodaphnopsis,andersonii,Lauraceae,Laurales,,,"['Alseodaphne andersonii', 'Cryptocarya andersonii']"
+Alsophila smithii,Alsophila,smithii,Cyatheaceae,Cyatheales,AM,FRED4,"['Hemitelia smithii', 'Cyathea smithii']"
+Alsophila tricolor,Alsophila,tricolor,Cyatheaceae,Cyatheales,AM,FRED4,
+Alstonia scholaris,Alstonia,scholaris,Apocynaceae,Gentianales,AM,FRED4,"['Echites scholaris', 'Pala scholaris']"
+Amaioua glomerulata,Amaioua,glomerulata,Rubiaceae,Gentianales,AM,FRED4,"['Rondeletia glomerulata', 'Mussaenda glomerulata']"
+Amaioua guianensis,Amaioua,guianensis,Rubiaceae,Gentianales,AM,FRED4,
+Ambrosia artemisiifolia,Ambrosia,artemisiifolia,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Ambrosia elatior var. artemisiifolia']
+Amelanchier alnifolia,Amelanchier,alnifolia,Rosaceae,Rosales,EcMAM,FungalRoot,"['Pyrus alnifolia', 'Amelanchier sanguinea var. alnifolia', 'Amelanchier canadensis var. alnifolia', 'Amelanchier diversifolia var. alnifolia', 'Aronia alnifolia']"
+Anaphalis aureopunctata,Anaphalis,aureopunctata,Asteraceae,Asterales,NMAM,FRED4,
+Anaphalis hancockii,Anaphalis,hancockii,Asteraceae,Asterales,AM,FRED4,
+Anaxagorea javanica,Anaxagorea,javanica,Annonaceae,Magnoliales,,,
+Andesanthus lepidotus,Andesanthus,lepidotus,Melastomataceae,Myrtales,,,"['Tibouchina lepidota', 'Pleroma lepidotum', 'Chaetogastra lepidota', 'Rhexia lepidota']"
+Andropogon gerardii,Andropogon,gerardii,Poaceae,Poales,AM,Maherali et. al. 2016,
+Androsace occidentalis,Androsace,occidentalis,Primulaceae,Ericales,,,"['Primula occidentalis', 'Aretia occidentalis', 'Amadea occidentalis']"
+Anemone cylindrica,Anemone,cylindrica,Ranunculaceae,Ranunculales,,,
+Aniba coto,Aniba,coto,Lauraceae,Laurales,,,['Nectandra coto']
+Aniba guianensis,Aniba,guianensis,Lauraceae,Laurales,AM,FRED4,['Cedrota guianensis']
+Aniba hostmanniana,Aniba,hostmanniana,Lauraceae,Laurales,AM,FRED4,['Aydendron hostmannianum']
+Aniba muca,Aniba,muca,Lauraceae,Laurales,,,"['Aydendron muca', 'Laurus muca']"
+Aniba terminalis,Aniba,terminalis,Lauraceae,Laurales,AM,FRED4,
+Antennaria neglecta,Antennaria,neglecta,Asteraceae,Asterales,AM,FungalRoot,
+Antennaria parvifolia,Antennaria,parvifolia,Asteraceae,Asterales,AM,FRED4,['Antennaria dioica var. parvifolia']
+Anthyllis cytisoides,Anthyllis,cytisoides,Fabaceae,Fabales,AM,Maherali et. al. 2016,['Zenopogon cytisoides']
+Anthyllis terniflora,Anthyllis,terniflora,Fabaceae,Fabales,AM,Maherali et. al. 2016,"['Anthyllis cytisoides subsp. terniflora', 'Genista terniflora']"
+Antiaris toxicaria,Antiaris,toxicaria,Moraceae,Rosales,NMAM,FungalRoot,"['Cestrum toxicarium', 'Mithridatea toxicaria', 'Ipo toxicaria']"
+Antidesma maclurei,Antidesma,maclurei,Phyllanthaceae,Malpighiales,AM,FRED4,
+Aphanamixis polystachya,Aphanamixis,polystachya,Meliaceae,Sapindales,AM,FRED4,"['Amoora polystachya', 'Aglaia polystachya', 'Ricinocarpodendron polystachyum']"
+Apodytes dimidiata,Apodytes,dimidiata,Metteniusaceae,Metteniusales,NMAM,FungalRoot,
+Aporosa octandra,Aporosa,octandra,Phyllanthaceae,Malpighiales,AM,FRED4,['Myrica octandra']
+Aporosa subcaudata,Aporosa,subcaudata,Phyllanthaceae,Malpighiales,,,
+Aporosa yunnanensis,Aporosa,yunnanensis,Phyllanthaceae,Malpighiales,AM,FRED4,['Aporosa wallichii f. yunnanensis']
+Araucaria luxurians,Araucaria,luxurians,Araucariaceae,Araucariales,AM,FRED4,"['Eutassa luxurians', 'Araucaria columnaris f. luxurians', 'Araucaria cookii var. luxurians']"
+Araucaria rulei,Araucaria,rulei,Araucariaceae,Araucariales,AM,FRED4,"['Eutassa rulei', 'Eutacta rulei']"
+Arbutus unedo,Arbutus,unedo,Ericaceae,Ericales,EcM,Maherali et. al. 2016,
+Archidendron clypearia,Archidendron,clypearia,Fabaceae,Fabales,AM,FRED4,"['Pithecellobium clypearia', 'Abarema clypearia', 'Feuilleea clypearia', 'Inga clypearia', 'Albizia clypearia']"
+Archidendron lucidum,Archidendron,lucidum,Fabaceae,Fabales,AM,FRED4,"['Pithecellobium lucidum', 'Abarema lucida']"
+Ardisia depressa,Ardisia,depressa,Primulaceae,Ericales,AM,FRED4,
+Ardisia japonica,Ardisia,japonica,Primulaceae,Ericales,AM,FRED4,"['Tinus japonica', 'Bladhia japonica']"
+Ardisia quinquegona,Ardisia,quinquegona,Primulaceae,Ericales,NMAM,FungalRoot,['Bladhia quinquegona']
+Arenaria serpyllifolia,Arenaria,serpyllifolia,Caryophyllaceae,Caryophyllales,NMAM,FRED4,"['Stellaria serpyllifolia', 'Alsinanthus serpyllifolius']"
+Aristotelia serrata,Aristotelia,serrata,Elaeocarpaceae,Oxalidales,AM,FRED4,['Dicera serrata']
+Armeria velutina,Armeria,velutina,Plumbaginaceae,Caryophyllales,NMAM,Maherali et. al. 2016,"['Statice velutina', 'Armeria maritima subsp. velutina']"
+Arnica fulgens,Arnica,fulgens,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Arnica montana var. fulgens']
+Arnica sororia,Arnica,sororia,Asteraceae,Asterales,AM,FungalRoot,['Arnica fulgens var. sororia']
+Artemisia barrelieri,Artemisia,barrelieri,Asteraceae,Asterales,,,['Seriphidium barrelieri']
+Artemisia cana,Artemisia,cana,Asteraceae,Asterales,AM,FungalRoot,['Seriphidium canum']
+Artemisia frigida,Artemisia,frigida,Asteraceae,Asterales,AM,FRED4,['Absinthium frigidum']
+Artemisia igniaria,Artemisia,igniaria,Asteraceae,Asterales,AM,FRED4,
+Artemisia ludoviciana,Artemisia,ludoviciana,Asteraceae,Asterales,AM,FRED4,"['Artemisia vulgaris var. ludoviciana', 'Artemisia vulgaris subsp. ludoviciana']"
+Artemisia mongolica,Artemisia,mongolica,Asteraceae,Asterales,AM,FRED4,['Artemisia vulgaris var. mongolica']
+Artocarpus lakoocha,Artocarpus,lakoocha,Moraceae,Rosales,,,
+Artocarpus styracifolius,Artocarpus,styracifolius,Moraceae,Rosales,AM,FRED4,
+Ascarina lucida,Ascarina,lucida,Chloranthaceae,Chloranthales,AM,FRED4,
+Asclepias incarnata,Asclepias,incarnata,Apocynaceae,Gentianales,AM,Maherali et. al. 2016,['Acerates incarnata']
+Asclepias syriaca,Asclepias,syriaca,Apocynaceae,Gentianales,AM,Maherali et. al. 2016,
+Asclepias tuberosa,Asclepias,tuberosa,Apocynaceae,Gentianales,AM,Maherali et. al. 2016,
+Asimina triloba,Asimina,triloba,Annonaceae,Magnoliales,AM,FRED4,"['Uvaria triloba', 'Porcelia triloba', 'Annona triloba']"
+Asparagus schoberioides,Asparagus,schoberioides,Asparagaceae,Asparagales,AM,FRED4,
+Asplenium bulbiferum,Asplenium,bulbiferum,Aspleniaceae,Polypodiales,AM,FRED4,"['Asplenium marinum var. bulbiferum', 'Caenopteris bulbifera', 'Chamaefilix bulbifera']"
+Astelia fragrans,Astelia,fragrans,Asteliaceae,Asparagales,AM,FRED4,['Funckia fragrans']
+Astelia nervosa,Astelia,nervosa,Asteliaceae,Asparagales,AM,FRED4,['Funckia nervosa']
+Aster lanceolatus,Aster,lanceolatus,Asteraceae,Asterales,AM,FungalRoot,
+Aster scaber,Aster,scaber,Asteraceae,Asterales,AM,FRED4,"['Cardiagyris scabra', 'Doellingeria scabra']"
+Aster tataricus,Aster,tataricus,Asteraceae,Asterales,AM,FRED4,
+Astilbe rivularis,Astilbe,rivularis,Saxifragaceae,Saxifragales,AM,FRED4,
+Astilbe rubra,Astilbe,rubra,Saxifragaceae,Saxifragales,AM,FRED4,
+Astragalus aboriginum,Astragalus,aboriginum,Fabaceae,Fabales,,,
+Astragalus agrestis,Astragalus,agrestis,Fabaceae,Fabales,,,['Phaca agrestis']
+Astragalus bisulcatus,Astragalus,bisulcatus,Fabaceae,Fabales,AM,FungalRoot,"['Phaca bisulcata', 'Diholcos bisulcatus', 'Tragacantha bisulcata']"
+Astragalus canadensis,Astragalus,canadensis,Fabaceae,Fabales,,,"['Phaca canadensis', 'Tragacantha canadensis']"
+Astragalus scaberrimus,Astragalus,scaberrimus,Fabaceae,Fabales,AM,FungalRoot,['Tragacantha scaberrima']
+Athyrium monomachii,Athyrium,monomachii,Athyriaceae,Polypodiales,AM,FRED4,['Athyrium filix-femina var. monomachii']
+Athyrium sinense,Athyrium,sinense,Athyriaceae,Polypodiales,AM,FRED4,['Athyrium filix-femina subsp. sinense']
+Athyrium spinulosum,Athyrium,spinulosum,Athyriaceae,Polypodiales,AM,FRED4,"['Cystopteris spinulosa', 'Pseudocystopteris spinulosa']"
+Atractylis humilis,Atractylis,humilis,Asteraceae,Asterales,,,
+Baccaurea ramiflora,Baccaurea,ramiflora,Phyllanthaceae,Malpighiales,AM,FungalRoot,
+Baptisia alba,Baptisia,alba,Fabaceae,Fabales,AM,Maherali et. al. 2016,"['Podalyria alba', 'Sophora alba', 'Crotalaria alba']"
+Barringtonia fusicarpa,Barringtonia,fusicarpa,Lecythidaceae,Ericales,,,
+Barringtonia racemosa,Barringtonia,racemosa,Lecythidaceae,Ericales,AM,FRED4,"['Caryophyllus racemosus', 'Butonica racemosa', 'Butonica alba', 'Eugenia racemosa', 'Michelia racemosa', 'Stravadium racemosum', 'Huttum racemosum']"
+Bathysa australis,Bathysa,australis,Rubiaceae,Gentianales,,,"['Voigtia australis', 'Cinchona australis', 'Exostema australe']"
+Beilschmiedia purpurascens,Beilschmiedia,purpurascens,Lauraceae,Laurales,,,
+Beilschmiedia tarairi,Beilschmiedia,tarairi,Lauraceae,Laurales,AM,FRED4,['Laurus tarairi']
+Beilschmiedia tawa,Beilschmiedia,tawa,Lauraceae,Laurales,AM,FRED4,['Laurus tawa']
+Berberis thunbergii,Berberis,thunbergii,Berberidaceae,Ranunculales,AM,FRED4,
+Berteroa incana,Berteroa,incana,Brassicaceae,Brassicales,NM,Maherali et. al. 2016,"['Moenchia incana', 'Vesicaria incana', 'Alyssum incanum', 'Farsetia incana']"
+Betula costata,Betula,costata,Betulaceae,Fagales,EcM,FRED4,"['Betula ermanii f. costata', 'Betula ermanii var. costata', 'Betula ulmifolia var. costata']"
+Betula dahurica,Betula,dahurica,Betulaceae,Fagales,EcM,FRED4,
+Betula fruticosa,Betula,fruticosa,Betulaceae,Fagales,EcM,FRED4,
+Betula lenta,Betula,lenta,Betulaceae,Fagales,EcM,FRED4,
+Betula pendula,Betula,pendula,Betulaceae,Fagales,EcM,FRED4,"['Betula alba lusus pendula', 'Betula alba var. pendula', 'Betula alba var. pendula']"
+Betula utilis,Betula,utilis,Betulaceae,Fagales,EcM,FRED4,
+Bituminaria bituminosa,Bituminaria,bituminosa,Fabaceae,Fabales,AM,FungalRoot,"['Aspalthium bituminosum', 'Lotodes bituminosum', 'Rhynchodium bituminosum', 'Psoralea bituminosa', 'Bipontinia bituminosa']"
+Blastus cochinchinensis,Blastus,cochinchinensis,Melastomataceae,Myrtales,AM,FRED4,
+Blastus pauciflorus,Blastus,pauciflorus,Melastomataceae,Myrtales,AM,FRED4,"['Oxyspora pauciflora', 'Allomorphia pauciflora']"
+Blechnopsis orientalis,Blechnopsis,orientalis,Blechnaceae,Polypodiales,AM,FRED4,
+Blechnum fluviatilis,Blechnum,fluviatilis,Aspleniaceae,Polypodiales,,,
+Blechnum lanceolatum,Blechnum,lanceolatum,Aspleniaceae,Polypodiales,,,
+Blepharocalyx eggersii,Blepharocalyx,eggersii,Myrtaceae,Myrtales,AM,FRED4,"['Marlieriopsis eggersii', 'Mitranthes eggersii']"
+Blumeodendron tokbrai,Blumeodendron,tokbrai,Euphorbiaceae,Malpighiales,,,"['Mallotus tokbrai', 'Elateriospermum tokbrai', 'Blumeodendron elateriospermum', 'Rottlera tokbrai']"
+Bouteloua curtipendula,Bouteloua,curtipendula,Poaceae,Poales,AM,Maherali et. al. 2016,"['Cynodon curtipendulus', 'Atheropogon curtipendulus', 'Dinebra curtipendula', 'Andropogon curtipendulus', 'Chloris curtipendula', 'Eutriana curtipendula']"
+Bouteloua gracilis,Bouteloua,gracilis,Poaceae,Poales,AM,Maherali et. al. 2016,"['Atheropogon gracilis', 'Chondrosum gracile', 'Eutriana gracilis', 'Actinochloa gracilis']"
+Brachypodium phoenicoides,Brachypodium,phoenicoides,Poaceae,Poales,AM,FRED4,"['Schedonorus phoenicoides', 'Brachypodium pinnatum subsp. phoenicoides', 'Brachypodium pinnatum var. phoenicoides', 'Festuca phoenicoides', 'Brachypodium pinnatum subsp. phoenicoides', 'Brachypodium cespitosum var. phoenicoides', 'Poa phoenicoides', 'Brachypodium ramosum var. phoenicoides', 'Brachypodium ramosum proles phoenicoides', 'Brachypodium pinnatum var. phoenicoides', 'Brachypodium caespitosum var. phoenicoides', 'Triticum phoenicoides', 'Bromus phoenicoides']"
+Brachypodium pinnatum,Brachypodium,pinnatum,Poaceae,Poales,AM,FRED4,"['Festuca pinnata', 'Bromus pinnatus', 'Tragus pinnatus', 'Triticum pinnatum', 'Agropyron pinnatum']"
+Brachypodium sylvaticum,Brachypodium,sylvaticum,Poaceae,Poales,AM,FRED4,"['Bromus pinnatus var. sylvaticus', 'Festuca sylvatica', 'Brachypodium pinnatum var. sylvaticum', 'Brachypodium pinnatum var. sylvaticum', 'Festuca pinnata var. sylvatica', 'Brevipodium sylvaticum', 'Agropyron sylvaticum', 'Bromus sylvaticus', 'Triticum sylvaticum']"
+Bromus catharticus,Bromus,catharticus,Poaceae,Poales,AM,FRED4,['Ceratochloa cathartica']
+Bromus erectus,Bromus,erectus,Poaceae,Poales,AM,FRED4,"['Forasaccus erectus', 'Festuca erecta', 'Schedonorus erectus', 'Bromopsis erecta', 'Zerna erecta']"
+Bromus inermis,Bromus,inermis,Poaceae,Poales,NMAM,FRED4,"['Forasaccus inermis', 'Zerna inermis', 'Festuca inermis', 'Schedonorus inermis', 'Bromopsis inermis']"
+Bromus madritensis,Bromus,madritensis,Poaceae,Poales,AM,FRED4,"['Anisantha madritensis', 'Zerna madritensis', 'Genea madritensis', 'Festuca madritensis', 'Bromus rubens subsp. madritensis', 'Bromus sterilis var. madritensis']"
+Brosimum lactescens,Brosimum,lactescens,Moraceae,Rosales,AM,FRED4,['Brosimopsis lactescens']
+Brosimum rubescens,Brosimum,rubescens,Moraceae,Rosales,AM,FRED4,['Piratinera rubescens']
+Brosimum utile,Brosimum,utile,Moraceae,Rosales,AM,FRED4,"['Piratinera utilis', 'Galactodendrum utile']"
+Calamagrostis canadensis,Calamagrostis,canadensis,Poaceae,Poales,AM,FungalRoot,"['Arundo canadensis', 'Calamagrostis langsdorffii var. marylandica', 'Deyeuxia canadensis']"
+Calamus rhabdocladus,Calamus,rhabdocladus,Arecaceae,Arecales,AM,FRED4,
+Calliandra houstoniana,Calliandra,houstoniana,Fabaceae,Fabales,AM,FRED4,"['Mimosa houstoniana', 'Anneslia houstoniana']"
+Callitropsis nootkatensis,Callitropsis,nootkatensis,Cupressaceae,Cupressales,AM,FRED4,"['Xanthocyparis nootkatensis', 'Chamaecyparis nootkatensis', 'Cupressus nootkatensis']"
+Calluna vulgaris,Calluna,vulgaris,Ericaceae,Ericales,ErM,FRED4,"['Ericoides vulgaris', 'Erica vulgaris']"
+Calocedrus decurrens,Calocedrus,decurrens,Cupressaceae,Cupressales,AM,FRED4,"['Heyderia decurrens', 'Thuja decurrens', 'Libocedrus decurrens']"
+Calpurnia aurea,Calpurnia,aurea,Fabaceae,Fabales,,,"['Virgilia aurea', 'Podalyria aurea', 'Sophora aurea']"
+Caltha palustris,Caltha,palustris,Ranunculaceae,Ranunculales,NMAM,FRED4,"['Populago palustris', 'Trollius palustris']"
+Calycolpus goetheanus,Calycolpus,goetheanus,Myrtaceae,Myrtales,AM,FRED4,['Myrtus goetheana']
+Campanula rotundifolia,Campanula,rotundifolia,Campanulaceae,Asterales,NMAM,FRED4,
+Canarium album,Canarium,album,Burseraceae,Sapindales,AM,FRED4,['Pimela alba']
+Canarium subulatum,Canarium,subulatum,Burseraceae,Sapindales,AM,FungalRoot,
+Carallia brachiata,Carallia,brachiata,Rhizophoraceae,Malpighiales,AM,FRED4,"['Karekandelia brachiata', 'Petalotoma brachiata', 'Diatoma brachiata']"
+Carapichea pacimonica,Carapichea,pacimonica,Rubiaceae,Gentianales,AM,FRED4,"['Uragoga pacimonica', 'Psychotria pacimonica']"
+Carex atrofusca,Carex,atrofusca,Cyperaceae,Poales,,,['Proteocarpus atrofuscus']
+Carex coriophora,Carex,coriophora,Cyperaceae,Poales,,,"['Carex atrofusca subsp. coriophora', 'Carex atrofusca var. coriophora']"
+Carex filifolia,Carex,filifolia,Cyperaceae,Poales,NM,Maherali et. al. 2016,"['Olotrema filifolia', 'Uncinia filifolia']"
+Carex flacca,Carex,flacca,Cyperaceae,Poales,NMAM,FRED4,
+Carex humulis,Carex,humulis,Cyperaceae,Poales,NM,FRED4,
+Carex korshinskyi,Carex,korshinskyi,Cyperaceae,Poales,NMAM,FRED4,"['Carex supina var. korshinskyi', 'Carex supina subsp. korshinskyi']"
+Carex lasiocarpa,Carex,lasiocarpa,Cyperaceae,Poales,NM,FRED4,
+Carex obtusata,Carex,obtusata,Cyperaceae,Poales,NMAM,FRED4,"['Genersichia obtusata', 'Psyllophora obtusata']"
+Carex pseuduncinoides,Carex,pseuduncinoides,Cyperaceae,Poales,,,['Kobresia pseuduncinoides']
+Carex tibetikobresia,Carex,tibetikobresia,Cyperaceae,Poales,NMAM,FungalRoot,"['Kobresia capillifolia var. tibetica', 'Kobresia tibetica']"
+Carpinus betulus,Carpinus,betulus,Betulaceae,Fagales,EcM,FRED4,
+Carpinus caroliniana,Carpinus,caroliniana,Betulaceae,Fagales,EcM,FungalRoot,
+Carpinus cordata,Carpinus,cordata,Betulaceae,Fagales,EcM,FRED4,['Distegocarpus cordatus']
+Carpodetus serratus,Carpodetus,serratus,Rousseaceae,Asterales,AM,FRED4,
+Carya cordiformis,Carya,cordiformis,Juglandaceae,Fagales,EcM,FungalRoot,"['Juglans cordiformis', 'Hicorius cordiformis']"
+Carya glabra,Carya,glabra,Juglandaceae,Fagales,EcM,FRED4,"['Juglans glabra', 'Hicorius glabra', 'Scoria glabra']"
+Carya ovata,Carya,ovata,Juglandaceae,Fagales,EcM,FRED4,"['Juglans alba var. ovata', 'Juglans alba ovata', 'Carya alba subsp. ovata', 'Juglans ovata', 'Hicorius ovata', 'Scoria ovata']"
+Caryota maxima,Caryota,maxima,Arecaceae,Arecales,AM,FRED4,['Caryota rumphiana var. javanica']
+Castanea henryi,Castanea,henryi,Fagaceae,Fagales,EcM,FRED4,['Castanopsis henryi']
+Castanopsis boisii,Castanopsis,boisii,Fagaceae,Fagales,,,
+Castanopsis calathiformis,Castanopsis,calathiformis,Fagaceae,Fagales,AM,FungalRoot,"['Lithocarpus calathiformis', 'Pasania calathiformis', 'Quercus calathiformis', 'Synaedrys calathiformis']"
+Castanopsis carlesii,Castanopsis,carlesii,Fagaceae,Fagales,EcM,FRED4,"['Shiia carlesii', 'Synaedrys carlesii', 'Quercus carlesii', 'Castanopsis cuspidata var. carlesii']"
+Castanopsis echinocarpa,Castanopsis,echinocarpa,Fagaceae,Fagales,EcM,FRED4,['Castanopsis tribuloides var. echinocarpa']
+Castanopsis eyrei,Castanopsis,eyrei,Fagaceae,Fagales,EcM,FRED4,"['Lithocarpus eyrei', 'Pasania eyrei', 'Quercus eyrei']"
+Castanopsis fabri,Castanopsis,fabri,Fagaceae,Fagales,EcM,FRED4,
+Castanopsis fargesii,Castanopsis,fargesii,Fagaceae,Fagales,EcM,FRED4,
+Castanopsis ferox,Castanopsis,ferox,Fagaceae,Fagales,,,"['Quercus ferox', 'Castanopsis tribuloides var. ferox']"
+Castanopsis fissa,Castanopsis,fissa,Fagaceae,Fagales,EcM,FRED4,"['Lithocarpus fissus', 'Pasania fissa', 'Quercus fissa', 'Shiia fissa', 'Synaedrys fissa']"
+Castanopsis fleuryi,Castanopsis,fleuryi,Fagaceae,Fagales,,,
+Castanopsis hystrix,Castanopsis,hystrix,Fagaceae,Fagales,EcM,FRED4,
+Castanopsis indica,Castanopsis,indica,Fagaceae,Fagales,NMAM,Maherali et. al. 2016,"['Quercus indica', 'Castanea indica']"
+Castanopsis wattii,Castanopsis,wattii,Fagaceae,Fagales,EcM,FRED4,"['Castanea wattii', 'Castanopsis tribuloides var. wattii']"
+Catalpa bignonioides,Catalpa,bignonioides,Bignoniaceae,Lamiales,AM,FRED4,
+Catostemma sclerophyllum,Catostemma,sclerophyllum,Malvaceae,Malvales,AM,FRED4,
+Catunaregam spinosa,Catunaregam,spinosa,Rubiaceae,Gentianales,AM,FRED4,"['Xeromphis spinosa', 'Randia spinosa', 'Canthium spinosum', 'Gardenia spinosa']"
+Caulophyllum robustum,Caulophyllum,robustum,Berberidaceae,Ranunculales,AM,FRED4,"['Leontice robusta', 'Caulophyllum thalictroides subsp. robustum']"
+Cecropia angustifolia,Cecropia,angustifolia,Urticaceae,Rosales,,,
+Cedrela montana,Cedrela,montana,Meliaceae,Sapindales,,,['Surenus montana']
+Cedrus libani,Cedrus,libani,Pinaceae,Pinales,EcM,FRED4,"['Larix cedrus', 'Picea cedrus', 'Abies cedrus', 'Cedrus effusa', 'Cedrus libanotica subsp. libani', 'Pinus cedrus']"
+Celtis australis,Celtis,australis,Cannabaceae,Rosales,AM,FRED4,
+Celtis sinensis,Celtis,sinensis,Cannabaceae,Rosales,AM,FRED4,['Celtis tetrandra subsp. sinensis']
+Celtis tetrandra,Celtis,tetrandra,Cannabaceae,Rosales,AM,FRED4,['Celtis sinensis var. tetrandra']
+Celtis timorensis,Celtis,timorensis,Cannabaceae,Rosales,,,
+Cenchrus americanus,Cenchrus,americanus,Poaceae,Poales,,,"['Pennisetum americanum', 'Panicum americanum']"
+Centaurea pectinata,Centaurea,pectinata,Asteraceae,Asterales,,,['Jacea pectinata']
+Centronia laurifolia,Centronia,laurifolia,Melastomataceae,Myrtales,,,
+Cephalotaxus harringtonii,Cephalotaxus,harringtonii,Cephalotaxaceae,Pinales,AM,FRED4,
+Cerastium arvense,Cerastium,arvense,Caryophyllaceae,Caryophyllales,NMAM,FRED4,"['Alsine arvensis', 'Leucodonium arvense', 'Centunculus arvensis']"
+Cercidiphyllum japonicum,Cercidiphyllum,japonicum,Cercidiphyllaceae,Saxifragales,AM,FRED4,
+Cercis canadensis,Cercis,canadensis,Fabaceae,Fabales,AM,FRED4,['Siliquastrum canadense']
+Cestrum schlechtendalii,Cestrum,schlechtendalii,Solanaceae,Solanales,,,
+Chamaecrista fasciculata,Chamaecrista,fasciculata,Fabaceae,Fabales,AM,FungalRoot,['Cassia fasciculata']
+Chamaecyparis obtusa,Chamaecyparis,obtusa,Cupressaceae,Cupressales,AM,FRED4,"['Retinispora obtusa', 'Cupressus obtusa', 'Chamaepeuce obtusa']"
+Chamaecyparis pisifera,Chamaecyparis,pisifera,Cupressaceae,Cupressales,AM,FRED4,"['Thuja pisifera', 'Retinispora pisifera', 'Cupressus pisifera']"
+Chamaerhodos erecta,Chamaerhodos,erecta,Rosaceae,Rosales,NM,FRED4,['Sibbaldia erecta']
+Chassalia subnuda,Chassalia,subnuda,Rubiaceae,Gentianales,AM,FRED4,"['Uragoga subnuda', 'Psychotria subnuda']"
+Chenopodium album,Chenopodium,album,Amaranthaceae,Caryophyllales,NMAM,FRED4,"['Chenopodium viride var. album', 'Botrys albus', 'Atriplex alba']"
+Chionanthus virginicus,Chionanthus,virginicus,Oleaceae,Lamiales,AM,FRED4,
+Chloranthus henryi,Chloranthus,henryi,Chloranthaceae,Chloranthales,,,
+Choerospondias axillaris,Choerospondias,axillaris,Anacardiaceae,Sapindales,AM,FRED4,"['Spondias axillaris', 'Poupartia axillaris']"
+Chomelia psilocarpa,Chomelia,psilocarpa,Rubiaceae,Gentianales,AM,FRED4,
+Chomelia tenuiflora,Chomelia,tenuiflora,Rubiaceae,Gentianales,AM,FRED4,"['Caruelina tenuiflora', 'Anisomeris tenuiflora']"
+Chromolucuma rubriflora,Chromolucuma,rubriflora,Sapotaceae,Ericales,AM,FRED4,['Pouteria rubriflora']
+Chrysojasminum fruticans,Chrysojasminum,fruticans,Oleaceae,Lamiales,AM,FRED4,['Jasminum fruticans']
+Chrysophyllum sanguinolentum,Chrysophyllum,sanguinolentum,Sapotaceae,Ericales,AM,FRED4,
+Chrysopsis villosa,Chrysopsis,villosa,Asteraceae,Asterales,AM,FungalRoot,
+Cibotium barometz,Cibotium,barometz,Cibotiaceae,Cyatheales,NM,FRED4,"['Dicksonia barometz', 'Polypodium barometz', 'Aspidium barometz', 'Nephrodium barometz']"
+Cichorium intybus,Cichorium,intybus,Asteraceae,Asterales,AM,FRED4,
+Cinnamomum austro-sinensis,Cinnamomum,austro-sinensis,Lauraceae,Laurales,AM,FRED4,
+Cinnamomum camphora,Cinnamomum,camphora,Lauraceae,Laurales,AM,FRED4,
+Cinnamomum chekiangense,Cinnamomum,chekiangense,Lauraceae,Laurales,AM,FRED4,
+Cinnamomum contractum,Cinnamomum,contractum,Lauraceae,Laurales,,,
+Cinnamomum glanduliferum,Cinnamomum,glanduliferum,Lauraceae,Laurales,AM,FungalRoot,
+Cinnamomum iners,Cinnamomum,iners,Lauraceae,Laurales,AM,FRED4,"['Cinnamomum nitidum var. iners', 'Laurus iners']"
+Cinnamomum micranthum,Cinnamomum,micranthum,Lauraceae,Laurales,AM,FRED4,
+Cinnamomum parthenoxylon,Cinnamomum,parthenoxylon,Lauraceae,Laurales,AM,FRED4,
+Cistus albidus,Cistus,albidus,Cistaceae,Malvales,EcM,FRED4,['Cistus vulgaris var. albidus']
+Cistus calycinus,Cistus,calycinus,Cistaceae,Malvales,,,"['Stegitris calicinus', 'Halimium calycinum', 'Halimium atriplicifolium var. calycinum', 'Helianthemum calycinum']"
+Cistus crispus,Cistus,crispus,Cistaceae,Malvales,,,['Cistus vulgaris var. crispus']
+Cistus halimifolius,Cistus,halimifolius,Cistaceae,Malvales,AM,FungalRoot,"['Strobon halimifolium', 'Helianthemum halimifolium', 'Halimium halimifolium']"
+Cistus ladanifer,Cistus,ladanifer,Cistaceae,Malvales,EcM,FRED4,
+Cistus libanotis,Cistus,libanotis,Cistaceae,Malvales,,,
+Cistus monspeliensis,Cistus,monspeliensis,Cistaceae,Malvales,EcM,FRED4,['Stephanocarpus monspeliensis']
+Cistus salviifolius,Cistus,salviifolius,Cistaceae,Malvales,EcM,FRED4,['Ledonia peduncularis var. salviifolia']
+Clarisia biflora,Clarisia,biflora,Moraceae,Rosales,,,
+Clarisia racemosa,Clarisia,racemosa,Moraceae,Rosales,AM,FungalRoot,
+Cleidion brevipetiolatum,Cleidion,brevipetiolatum,Euphorbiaceae,Malpighiales,AM,FungalRoot,
+Cleistogenes squarrosa,Cleistogenes,squarrosa,Poaceae,Poales,NMAM,FRED4,"['Molinia squarrosa', 'Kengia squarrosa', 'Diplachne squarrosa']"
+Clethra revoluta,Clethra,revoluta,Clethraceae,Ericales,,,['Cuellaria revoluta']
+Clinopodium nepeta,Clinopodium,nepeta,Lamiaceae,Lamiales,,,"['Melissa nepeta', 'Satureja nepeta', 'Calamintha officinalis var. nepeta', 'Satureja calamintha var. nepeta', 'Thymus nepeta', 'Satureja calamintha subsp. nepeta', 'Calamintha nepeta']"
+Clitoria javitensis,Clitoria,javitensis,Fabaceae,Fabales,AM,FRED4,"['Ternatea javitensis', 'Neurocarpum javitense']"
+Clusia alata,Clusia,alata,Clusiaceae,Malpighiales,,,
+Clusia ducuoides,Clusia,ducuoides,Clusiaceae,Malpighiales,,,
+Clusia elliptica,Clusia,elliptica,Clusiaceae,Malpighiales,,,
+Coccoloba excelsa,Coccoloba,excelsa,Polygonaceae,Caryophyllales,EcMAM,FRED4,
+Coccoloba manzinellensis,Coccoloba,manzinellensis,Polygonaceae,Caryophyllales,EcMAM,FRED4,['Uvifera manzinellensis']
+Comandra umbellata,Comandra,umbellata,Santalaceae,Santalales,AM,FungalRoot,['Thesium umbellatum']
+Combretum collinum,Combretum,collinum,Combretaceae,Myrtales,AM,FungalRoot,
+Combretum decandrum,Combretum,decandrum,Combretaceae,Myrtales,AM,FRED4,['Poivrea decandra']
+Convallaria majalis,Convallaria,majalis,Asparagaceae,Asparagales,NMAM,FRED4,"['Polygonatum majale', 'Lilium-convallium majale']"
+Coprosma ciliata,Coprosma,ciliata,Rubiaceae,Gentianales,AM,FRED4,
+Coprosma foetidissima,Coprosma,foetidissima,Rubiaceae,Gentianales,AM,FRED4,
+Coprosma linariifolia,Coprosma,linariifolia,Rubiaceae,Gentianales,AM,FRED4,['Coprosma propinqua var. linariifolia']
+Coprosma lucida,Coprosma,lucida,Rubiaceae,Gentianales,AM,FRED4,
+Coprosma rhamnoides,Coprosma,rhamnoides,Rubiaceae,Gentianales,AM,FRED4,
+Cordiera myrciifolia,Cordiera,myrciifolia,Rubiaceae,Gentianales,AM,FRED4,['Alibertia myrciifolia']
+Coreopsis palmata,Coreopsis,palmata,Asteraceae,Asterales,,,
+Coriaria arborea,Coriaria,arborea,Coriariaceae,Cucurbitales,AM,FRED4,
+Coriaria nepalensis,Coriaria,nepalensis,Coriariaceae,Cucurbitales,AM,Maherali et. al. 2016,
+Cornus bretschneideri,Cornus,bretschneideri,Cornaceae,Cornales,AM,FRED4,['Swida bretschneideri']
+Cornus controversa,Cornus,controversa,Cornaceae,Cornales,AM,FRED4,"['Bothrocaryum controversum', 'Swida controversa']"
+Cornus florida,Cornus,florida,Cornaceae,Cornales,AM,FRED4,"['Benthamia florida', 'Benthamidia florida', 'Cynoxylon floridum']"
+Cornus kousa,Cornus,kousa,Cornaceae,Cornales,AM,FRED4,"['Benthamia kousa', 'Benthamia japonica', 'Dendrobenthamia japonica', 'Benthamidia japonica', 'Cynoxylon japonicum', 'Cynoxylon kousa']"
+Cornus officinalis,Cornus,officinalis,Cornaceae,Cornales,EcMAM,FRED4,['Macrocarpium officinale']
+Cornus ulotricha,Cornus,ulotricha,Cornaceae,Cornales,AM,FRED4,['Swida ulotricha']
+Coronilla juncea,Coronilla,juncea,Fabaceae,Fabales,,,['Ornithopus junceus']
+Coronilla minima,Coronilla,minima,Fabaceae,Fabales,,,['Ornithopus minimus']
+Corylus ferox,Corylus,ferox,Betulaceae,Fagales,EcM,FRED4,
+Corylus sieboldiana,Corylus,sieboldiana,Betulaceae,Fagales,EcM,FRED4,"['Corylus heterophylla var. sieboldiana', 'Corylus rostrata var. sieboldiana']"
+Corynocarpus laevigatus,Corynocarpus,laevigatus,Corynocarpaceae,Cucurbitales,AM,FRED4,
+Corythophora alta,Corythophora,alta,Lecythidaceae,Ericales,AM,FRED4,
+Cotoneaster acutifolius,Cotoneaster,acutifolius,Rosaceae,Rosales,AM,FRED4,"['Pyrus acutifolia', 'Cotoneaster niger var. acutifolius']"
+Cotoneaster adpressus,Cotoneaster,adpressus,Rosaceae,Rosales,AM,FRED4,"['Cotoneaster horizontalis var. adpressus', 'Pyrus adpressa']"
+Cotoneaster multiflorus,Cotoneaster,multiflorus,Rosaceae,Rosales,AM,FRED4,['Pyrus multiflora']
+Couepia magnoliifolia,Couepia,magnoliifolia,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Crataegus monogyna,Crataegus,monogyna,Rosaceae,Rosales,AM,FRED4,"['Oxyacantha apiifolia', 'Mespilus oxyacantha subsp. monogyna', 'Mespilus monogyna', 'Crataegus oxyacantha proles monogyna', 'Oxyacantha monogyna', 'Crataegus oxyacantha var. monogyna', 'Crataegus oxyacantha subsp. monogyna', 'Crataegus oxyacantha monogyna']"
+Crataegus pinnatifida,Crataegus,pinnatifida,Rosaceae,Rosales,EcMAM,FRED4,"['Mespilus pinnatifida', 'Mespilus pentagyna var. pinnatifida', 'Crataegus oxyacantha var. pinnatifida']"
+Cratoxylum cochinchinense,Cratoxylum,cochinchinense,Hypericaceae,Malpighiales,AM,FRED4,"['Vismia cochinchinensis', 'Hypericum cochinchinense']"
+Crepis foetida,Crepis,foetida,Asteraceae,Asterales,AM,Maherali et. al. 2016,"['Hostia foetida', 'Wibelia foetida', 'Rhynchopappus foetidus', 'Anisoderis foetida', 'Arnoseris foetida', 'Barkhausia foetida', 'Berinia foetida', 'Picris foetida', 'Hieracium foetidum', 'Hieracioides foetida']"
+Crepis tectorum,Crepis,tectorum,Asteraceae,Asterales,NM,FRED4,"['Hieracioides tectorum', 'Hedypnois tectorum', 'Hieracium tectorum']"
+Critoniopsis floribunda,Critoniopsis,floribunda,Asteraceae,Asterales,,,['Vernonia floribunda']
+Critoniopsis pycnantha,Critoniopsis,pycnantha,Asteraceae,Asterales,,,['Vernonia pycnantha']
+Croton kongensis,Croton,kongensis,Euphorbiaceae,Malpighiales,AM,Maherali et. al. 2016,
+Cryptocarya acutifolia,Cryptocarya,acutifolia,Lauraceae,Laurales,,,
+Cryptocarya brachythyrsa,Cryptocarya,brachythyrsa,Lauraceae,Laurales,,,
+Cryptocarya chinensis,Cryptocarya,chinensis,Lauraceae,Laurales,AM,FRED4,['Beilschmiedia chinensis']
+Cryptocarya concinna,Cryptocarya,concinna,Lauraceae,Laurales,AM,FRED4,
+Cryptocarya yunnanensis,Cryptocarya,yunnanensis,Lauraceae,Laurales,AM,FungalRoot,
+Cryptomeria japonica,Cryptomeria,japonica,Cupressaceae,Cupressales,AM,FRED4,"['Cupressus japonica', 'Schubertia japonica', 'Taxodium japonicum']"
+Cunninghamia lanceolata,Cunninghamia,lanceolata,Cupressaceae,Cupressales,AM,FRED4,"['Araucaria lanceolata', 'Belis lanceolata', 'Abies lanceolata', 'Pinus lanceolata']"
+Cyathea smithii,Cyathea,smithii,Cyatheaceae,Cyatheales,AM,FRED4,
+Cycas nathorstii,Cycas,nathorstii,Cycadaceae,Cycadales,AM,FRED4,
+Cycas panzhihuaensis,Cycas,panzhihuaensis,Cycadaceae,Cycadales,AM,FRED4,
+Cydonia oblonga,Cydonia,oblonga,Rosaceae,Rosales,AM,FRED4,"['Pyrus cydonia', 'Pyrus oblonga', 'Cydonia vulgaris silvestris']"
+Cystopteris sudetica,Cystopteris,sudetica,Cystopteridaceae,Polypodiales,,,['Rhizomatopteris sudetica']
+Cytisus grandiflorus,Cytisus,grandiflorus,Fabaceae,Fabales,,,"['Laburnum grandiflorum', 'Sarothamnus grandiflorus', 'Genista grandiflora']"
+Dacrycarpus dacrydioides,Dacrycarpus,dacrydioides,Podocarpaceae,Araucariales,AM,FRED4,"['Nageia excelsa', 'Podocarpus dacrydioides', 'Nageia dacrydioides', 'Podocarpus excelsus']"
+Dacrycarpus imbricatus,Dacrycarpus,imbricatus,Podocarpaceae,Araucariales,AM,FRED4,"['Bracteocarpus imbricatus', 'Podocarpus imbricatus']"
+Dacrydium balansae,Dacrydium,balansae,Podocarpaceae,Araucariales,AM,FRED4,['Metadacrydium balansae']
+Dacrydium cupressinum,Dacrydium,cupressinum,Podocarpaceae,Araucariales,AM,FRED4,['Thalamia cupressina']
+Dacrydium gracile,Dacrydium,gracile,Podocarpaceae,Araucariales,AM,FRED4,['Corneria gracilis']
+Dacrydium pectinatum,Dacrydium,pectinatum,Podocarpaceae,Araucariales,AM,FRED4,['Corneria pectinata']
+Dacryodes peruviana,Dacryodes,peruviana,Burseraceae,Sapindales,,,['Pachylobus peruvianus']
+Dactylis glomerata,Dactylis,glomerata,Poaceae,Poales,AM,FRED4,"['Koeleria dactylis', 'Phalaris glomerata', 'Limnetis glomerata', 'Bromus glomeratus', 'Festuca glomerata']"
+Dalea purpurea,Dalea,purpurea,Fabaceae,Fabales,AM,Maherali et. al. 2016,"['Petalostemon purpureus', 'Psoralea purpurea', 'Kuhnistera purpurea']"
+Danthonia intermedia,Danthonia,intermedia,Poaceae,Poales,,,"['Merathrepta intermedia', 'Pentameris intermedia']"
+Daphniphyllum pentandrum,Daphniphyllum,pentandrum,Daphniphyllaceae,Saxifragales,AM,FRED4,
+Daucus carota,Daucus,carota,Apiaceae,Apiales,AM,FRED4,['Caucalis carota']
+Decaspermum gracilentum,Decaspermum,gracilentum,Myrtaceae,Myrtales,AM,FRED4,"['Eugenia gracilenta', 'Syzygium gracilentum']"
+Dendropanax dentigerus,Dendropanax,dentigerus,Araliaceae,Apiales,AM,FRED4,"['Textoria dentigera', 'Dendropanax chevalieri var. dentigerus', 'Gilibertia dentigera']"
+Deschampsia cespitosa,Deschampsia,cespitosa,Poaceae,Poales,NMAM,FRED4,"['Agrostis cespitosa', 'Aira major subsp. cespitosa', 'Avena cespitosa', 'Campella cespitosa', 'Aira cespitosa', 'Podionapus cespitosus']"
+Descurainia sophia,Descurainia,sophia,Brassicaceae,Brassicales,NM,FRED4,"['Phryne sophia', 'Arabis sophia', 'Crucifera sophia', 'Discurea sophia', 'Sisymbrium sophia', 'Sophia vulgaris']"
+Desmodium canadense,Desmodium,canadense,Fabaceae,Fabales,,,"['Pleurolobus canadensis', 'Hedysarum canadense', 'Edusaron canadense']"
+Deutzia glabrata,Deutzia,glabrata,Hydrangeaceae,Cornales,AM,FRED4,
+Deutzia grandiflora,Deutzia,grandiflora,Hydrangeaceae,Cornales,AM,FRED4,
+Dicksonia squarrosa,Dicksonia,squarrosa,Dicksoniaceae,Cyatheales,AM,FRED4,['Trichomanes squarrosum']
+Dicranopteris linearis,Dicranopteris,linearis,Gleicheniaceae,Gleicheniales,AM,FRED4,"['Gleichenia linearis', 'Polypodium lineare']"
+Dicranopteris pedata,Dicranopteris,pedata,Gleicheniaceae,Gleicheniales,NM,FRED4,['Polypodium pedatum']
+Didymocheton spectabilis,Didymocheton,spectabilis,Meliaceae,Sapindales,AM,FRED4,"['Dysoxylum spectabile', 'Trichilia spectabilis']"
+Dioon rzedowskii,Dioon,rzedowskii,Zamiaceae,Cycadales,AM,FRED4,
+Dioscorea nipponica,Dioscorea,nipponica,Dioscoreaceae,Dioscoreales,AM,FRED4,
+Diospyros strigosa,Diospyros,strigosa,Ebenaceae,Ericales,AM,FRED4,
+Diospyros virginiana,Diospyros,virginiana,Ebenaceae,Ericales,AM,FRED4,['Persimon virginiana']
+Diplospora dubia,Diplospora,dubia,Rubiaceae,Gentianales,AM,FRED4,"['Canthium dubium', 'Discospermum dubium', 'Tricalysia dubia']"
+Dovyalis abyssinica,Dovyalis,abyssinica,Salicaceae,Malpighiales,,,['Rumea abyssinica']
+Draba nemorosa,Draba,nemorosa,Brassicaceae,Brassicales,NM,Maherali et. al. 2016,['Tomostima nemorosum']
+Dracophyllum longifolium,Dracophyllum,longifolium,Ericaceae,Ericales,ErM,FRED4,['Epacris longifolia']
+Drymocallis arguta,Drymocallis,arguta,Rosaceae,Rosales,,,"['Potentilla agrimonioides var. arguta', 'Potentilla arguta', 'Potentilla pensylvanica var. arguta']"
+Dryopteris lepidopoda,Dryopteris,lepidopoda,Dryopteridaceae,Polypodiales,NM,FRED4,
+Dryopteris sparsa,Dryopteris,sparsa,Dryopteridaceae,Polypodiales,AM,FRED4,"['Aspidium sparsum', 'Lastrea sparsa', 'Nephrodium sparsum', 'Polystichum sparsum']"
+Dussia tessmannii,Dussia,tessmannii,Fabaceae,Fabales,,,
+Echinacea serotina,Echinacea,serotina,Asteraceae,Asterales,,,
+Ekebergia capensis,Ekebergia,capensis,Meliaceae,Sapindales,AM,Maherali et. al. 2016,['Trichilia capensis']
+Elaeagnus commutata,Elaeagnus,commutata,Elaeagnaceae,Rosales,AM,Maherali et. al. 2016,
+Elaeocarpus dentatus,Elaeocarpus,dentatus,Elaeocarpaceae,Oxalidales,AM,FRED4,"['Monocera dentata', 'Skidanthera dentata', 'Cassine dentata', 'Eriostemon dentatus', 'Dicera dentata']"
+Elaeocarpus dubius,Elaeocarpus,dubius,Elaeocarpaceae,Oxalidales,AM,FRED4,
+Elaeocarpus glabripetalus,Elaeocarpus,glabripetalus,Elaeocarpaceae,Oxalidales,AM,FRED4,
+Elaeocarpus hookerianus,Elaeocarpus,hookerianus,Elaeocarpaceae,Oxalidales,AM,FRED4,['Cassine hookeriana']
+Elaeocarpus sylvestris,Elaeocarpus,sylvestris,Elaeocarpaceae,Oxalidales,AM,FRED4,['Adenodus sylvestris']
+Eleutherococcus senticosus,Eleutherococcus,senticosus,Araliaceae,Apiales,AM,FRED4,"['Hedera senticosa', 'Acanthopanax senticosus']"
+Elymus canadensis,Elymus,canadensis,Poaceae,Poales,AM,FRED4,"['Hordeum canadense', 'Clinelymus canadensis', 'Roegneria canadensis', 'Terrellia canadensis']"
+Elymus lanceolatus,Elymus,lanceolatus,Poaceae,Poales,,,['Agropyron lanceolatum']
+Elymus repens,Elymus,repens,Poaceae,Poales,AM,FRED4,"['Agropyron repens', 'Frumentum repens', 'Triticum repens', 'Agropyron junceum var. repens', 'Elytrigia repens', 'Zeia repens']"
+Elymus virginicus,Elymus,virginicus,Poaceae,Poales,AM,FRED4,"['Hordeum virginicum', 'Terrellia virginica', 'Leptothrix virginica']"
+Embelia vestita,Embelia,vestita,Primulaceae,Ericales,AM,FRED4,"['Ribesiodes vestitum', 'Samara vestita']"
+Encephalartos gratus,Encephalartos,gratus,Zamiaceae,Cycadales,AM,FRED4,
+Endlicheria anomala,Endlicheria,anomala,Lauraceae,Laurales,AM,FRED4,['Goeppertia anomala']
+Endlicheria arenosa,Endlicheria,arenosa,Lauraceae,Laurales,AM,FRED4,
+Endlicheria bracteolata,Endlicheria,bracteolata,Lauraceae,Laurales,AM,FRED4,['Goeppertia sericea var. bracteolata']
+Endlicheria citriodora,Endlicheria,citriodora,Lauraceae,Laurales,AM,FRED4,
+Endlicheria longicaudata,Endlicheria,longicaudata,Lauraceae,Laurales,AM,FRED4,['Huberodaphne longicaudata']
+Endlicheria macrophylla,Endlicheria,macrophylla,Lauraceae,Laurales,AM,FRED4,['Ampelodaphne macrophylla']
+Endlicheria oreocola,Endlicheria,oreocola,Lauraceae,Laurales,,,
+Endlicheria ruforamula,Endlicheria,ruforamula,Lauraceae,Laurales,,,
+Endospermum chinense,Endospermum,chinense,Euphorbiaceae,Malpighiales,AM,FRED4,
+Engelhardia roxburghiana,Engelhardia,roxburghiana,Juglandaceae,Fagales,EcM,FRED4,"['Alfaropsis roxburghiana', 'Alfaroa roxburghiana']"
+Engelhardia serrata,Engelhardia,serrata,Juglandaceae,Fagales,,,
+Engelhardia spicata,Engelhardia,spicata,Juglandaceae,Fagales,,,['Engelhardia pterococca var. spicata']
+Ephedra distachya,Ephedra,distachya,Ephedraceae,Ephedrales,AM,FRED4,['Chaetocladus distachys']
+Ephedra fragilis,Ephedra,fragilis,Ephedraceae,Ephedrales,,,
+Equisetum hyemale,Equisetum,hyemale,Equisetaceae,Equisetales,NMAM,FRED4,"['Presla hyemalis', 'Hippochaete hyemalis']"
+Equisetum pratense,Equisetum,pratense,Equisetaceae,Equisetales,NM,FRED4,
+Eragrostis trichodes,Eragrostis,trichodes,Poaceae,Poales,AM,FungalRoot,['Poa trichodes']
+Erica arborea,Erica,arborea,Ericaceae,Ericales,ErM,FungalRoot,"['Arsace arborea', 'Ericoides arborea']"
+Erica scoparia,Erica,scoparia,Ericaceae,Ericales,,,"['Ericoides scoparia', 'Ericoides scoparia', 'Chlorocodon scoparius']"
+Erigeron canadensis,Erigeron,canadensis,Asteraceae,Asterales,AM,FRED4,"['Leptilon canadense', 'Marsea canadensis', 'Conyzella canadensis', 'Tessenia canadensis', 'Trimorpha canadensis', 'Conyza canadensis']"
+Erigeron glabellus,Erigeron,glabellus,Asteraceae,Asterales,,,['Tessenia glabella']
+Erigeron pumilus,Erigeron,pumilus,Asteraceae,Asterales,,,"['Tessenia pumila', 'Fragmosa pumila', 'Erigeron hirsutus']"
+Eriobotrya japonica,Eriobotrya,japonica,Rosaceae,Rosales,AM,FRED4,"['Photinia japonica', 'Mespilus japonica']"
+Eriotheca longitubulosa,Eriotheca,longitubulosa,Malvaceae,Malvales,,,
+Eriotheca surinamensis,Eriotheca,surinamensis,Malvaceae,Malvales,,,['Bombax surinamense']
+Erysimum inconspicuum,Erysimum,inconspicuum,Brassicaceae,Brassicales,NM,FungalRoot,['Erysimum asperum var. inconspicuum']
+Eschweilera albiflora,Eschweilera,albiflora,Lecythidaceae,Ericales,AM,FRED4,['Lecythis albiflora']
+Eschweilera atropetiolata,Eschweilera,atropetiolata,Lecythidaceae,Ericales,AM,FRED4,
+Eschweilera bracteosa,Eschweilera,bracteosa,Lecythidaceae,Ericales,AM,FRED4,['Lecythis bracteosa']
+Eschweilera coriacea,Eschweilera,coriacea,Lecythidaceae,Ericales,AM,FRED4,"['Lecythis coriacea', 'Jugastrum coriaceum']"
+Eschweilera decolorans,Eschweilera,decolorans,Lecythidaceae,Ericales,AM,FRED4,['Chytroma decolorans']
+Eschweilera grandiflora,Eschweilera,grandiflora,Lecythidaceae,Ericales,AM,FRED4,['Lecythis grandiflora']
+Eschweilera ovata,Eschweilera,ovata,Lecythidaceae,Ericales,AM,FRED4,['Lecythis ovata']
+Eschweilera parviflora,Eschweilera,parviflora,Lecythidaceae,Ericales,AM,FRED4,['Lecythis parviflora']
+Eschweilera pedicellata,Eschweilera,pedicellata,Lecythidaceae,Ericales,AM,FRED4,['Lecythis pedicellata']
+Eschweilera tenuifolia,Eschweilera,tenuifolia,Lecythidaceae,Ericales,AM,FRED4,['Lecythis tenuifolia']
+Eschweilera truncata,Eschweilera,truncata,Lecythidaceae,Ericales,AM,FRED4,
+Eschweilera wachenheimii,Eschweilera,wachenheimii,Lecythidaceae,Ericales,AM,FRED4,['Lecythis wachenheimii']
+Eucalyptus urophylla,Eucalyptus,urophylla,Myrtaceae,Myrtales,EcMAM,FRED4,
+Eugenia biflora,Eugenia,biflora,Myrtaceae,Myrtales,AM,FRED4,['Myrtus biflora']
+Eugenia florida,Eugenia,florida,Myrtaceae,Myrtales,,,
+Eugenia lambertiana,Eugenia,lambertiana,Myrtaceae,Myrtales,AM,FRED4,
+Eugenia lisboae,Eugenia,lisboae,Myrtaceae,Myrtales,AM,FRED4,
+Eugenia patrisii,Eugenia,patrisii,Myrtaceae,Myrtales,AM,FRED4,"['Myrtus patrisii', 'Stenocalyx patrisii']"
+Eugenia protenta,Eugenia,protenta,Myrtaceae,Myrtales,AM,FRED4,
+Eugenia pseudopsidium,Eugenia,pseudopsidium,Myrtaceae,Myrtales,AM,FRED4,"['Eugenia willdenowii', 'Myrtus pseudopsidium', 'Stenocalyx pseudopsidium']"
+Eugenia pusilliflora,Eugenia,pusilliflora,Myrtaceae,Myrtales,AM,FRED4,
+Eugenia sinemariensis,Eugenia,sinemariensis,Myrtaceae,Myrtales,,,"['Myrtus sinemariensis', 'Epleienda sinemariensis']"
+Eugenia spruceana,Eugenia,spruceana,Myrtaceae,Myrtales,AM,FRED4,
+Eumachia astrellantha,Eumachia,astrellantha,Rubiaceae,Gentianales,AM,FRED4,"['Chytropsia astrellantha', 'Margaritopsis astrellantha', 'Psychotria astrellantha']"
+Eumachia podocephala,Eumachia,podocephala,Rubiaceae,Gentianales,AM,FRED4,"['Psychotria podocephala', 'Uragoga podocephala', 'Mapouria podocephala', 'Margaritopsis podocephala']"
+Euonymus alatus,Euonymus,alatus,Celastraceae,Celastrales,AM,FRED4,"['Melanocarya alata', 'Euonymus striatus var. alatus', 'Euonymus striatus subsp. alatus', 'Celastrus alatus']"
+Euonymus verrucosus,Euonymus,verrucosus,Celastraceae,Celastrales,AM,FRED4,
+Euptelea pleiosperma,Euptelea,pleiosperma,Eupteleaceae,Ranunculales,,,
+Eurya japonica,Eurya,japonica,Pentaphylacaceae,Ericales,AM,FRED4,
+Fagus engleriana,Fagus,engleriana,Fagaceae,Fagales,EcM,FRED4,
+Fagus grandifolia,Fagus,grandifolia,Fagaceae,Fagales,EcM,FRED4,
+Fagus sylvatica,Fagus,sylvatica,Fagaceae,Fagales,EcM,FRED4,
+Fallopia convolvulus,Fallopia,convolvulus,Polygonaceae,Caryophyllales,NMAM,FRED4,"['Tiniaria convolvulus', 'Polygonum convolvulus', 'Reynoutria convolvulus', 'Bilderdykia convolvulus', 'Helxine convolvulus', 'Fagopyrum convolvulus']"
+Faramea bangii,Faramea,bangii,Rubiaceae,Gentianales,,,
+Faramea capillipes,Faramea,capillipes,Rubiaceae,Gentianales,AM,FRED4,
+Faramea platyneura,Faramea,platyneura,Rubiaceae,Gentianales,AM,FRED4,
+Faramea torquata,Faramea,torquata,Rubiaceae,Gentianales,AM,FRED4,
+Ferdinandusa hirsuta,Ferdinandusa,hirsuta,Rubiaceae,Gentianales,AM,FRED4,
+Ferdinandusa rudgeoides,Ferdinandusa,rudgeoides,Rubiaceae,Gentianales,AM,FRED4,['Aspidanthera rudgeoides']
+Festuca christianii-bernardii,Festuca,christianii-bernardii,Poaceae,Poales,,,
+Festuca hallii,Festuca,hallii,Poaceae,Poales,AM,FungalRoot,"['Festuca altaica subsp. hallii', 'Festuca altaica subvar. hallii', 'Melica hallii', 'Dalucum hallii', 'Festuca scabrella subsp. hallii']"
+Festuca ovina,Festuca,ovina,Poaceae,Poales,NMAM,FRED4,"['Bromus ovinus', 'Gnomonia ovina']"
+Festuca rubra,Festuca,rubra,Poaceae,Poales,NMAM,FRED4,"['Gramen rubrum', 'Festuca polymorpha var. rubra', 'Festuca communis var. rubra', 'Festuca ovina subsp. rubra', 'Festuca ovina var. rubra', 'Festuca duriuscula var. rubra']"
+Ficus apollinaris,Ficus,apollinaris,Moraceae,Rosales,,,
+Ficus carica,Ficus,carica,Moraceae,Rosales,AM,FRED4,
+Ficus citrifolia,Ficus,citrifolia,Moraceae,Rosales,AM,Maherali et. al. 2016,
+Ficus fistulosa,Ficus,fistulosa,Moraceae,Rosales,AM,FungalRoot,
+Ficus langkokensis,Ficus,langkokensis,Moraceae,Rosales,AM,FungalRoot,
+Ficus maclellandii,Ficus,maclellandii,Moraceae,Rosales,,,
+Ficus pertusa,Ficus,pertusa,Moraceae,Rosales,,,['Urostigma pertusum']
+Ficus simplicissima,Ficus,simplicissima,Moraceae,Rosales,,,
+Ficus sodiroi,Ficus,sodiroi,Moraceae,Rosales,,,
+Ficus tonduzii,Ficus,tonduzii,Moraceae,Rosales,,,
+Ficus variolosa,Ficus,variolosa,Moraceae,Rosales,AM,FRED4,
+Ficus vasculosa,Ficus,vasculosa,Moraceae,Rosales,,,
+Filipendula digitata,Filipendula,digitata,Rosaceae,Rosales,NMAM,FRED4,['Spiraea digitata']
+Fraxinus americana,Fraxinus,americana,Oleaceae,Lamiales,AM,FRED4,"['Ornus americana', 'Ornanthes americana', 'Calycomelia americana']"
+Fraxinus angustifolia,Fraxinus,angustifolia,Oleaceae,Lamiales,AM,FRED4,"['Fraxinus oxyphylla subsp. angustifolia', 'Fraxinus excelsior proles angustifolia', 'Fraxinus oxycarpa var. angustifolia', 'Fraxinus excelsior subsp. angustifolia', 'Fraxinus excelsior var. angustifolia']"
+Fraxinus chinensis,Fraxinus,chinensis,Oleaceae,Lamiales,AM,FRED4,
+Fraxinus excelsior,Fraxinus,excelsior,Oleaceae,Lamiales,AM,FRED4,
+Fraxinus mandshurica,Fraxinus,mandshurica,Oleaceae,Lamiales,AM,FRED4,"['Fraxinus nigra var. mandshurica', 'Fraxinus nigra subsp. mandshurica']"
+Fraxinus nigra,Fraxinus,nigra,Oleaceae,Lamiales,AM,FRED4,"['Leptalix nigra', 'Fraxinus americana var. nigra', 'Fraxinoides nigra', 'Calycomelia nigra']"
+Fuchsia excorticata,Fuchsia,excorticata,Onagraceae,Myrtales,AM,FRED4,['Skinnera excorticata']
+Fumana thymifolia,Fumana,thymifolia,Cistaceae,Malvales,AM,Maherali et. al. 2016,"['Helianthemum thymifolium', 'Helianthemum glutinosum var. thymifolium', 'Cistus thymifolius', 'Fumana glutinosa var. thymifolia', 'Fumanopsis thymifolia']"
+Gahnia procera,Gahnia,procera,Cyperaceae,Poales,AM,FRED4,
+Gahnia xanthocarpa,Gahnia,xanthocarpa,Cyperaceae,Poales,AM,FRED4,"['Gahnia setifolia var. xanthocarpa', 'Mariscus xanthocarpus', 'Lampocarya xanthocarpa', 'Cladium xanthocarpum']"
+Galearia maingayi,Galearia,maingayi,Pandaceae,Malpighiales,,,
+Galium aparine,Galium,aparine,Rubiaceae,Gentianales,NMAM,FRED4,"['Asterophyllum aparine', 'Aparine vulgaris', 'Rubia aparine', 'Galion aparinum']"
+Galium boreale,Galium,boreale,Rubiaceae,Gentianales,AM,FRED4,"['Aparine borealis', 'Trichogalium boreale', 'Rubia borealis']"
+Garcinia cowa,Garcinia,cowa,Clusiaceae,Malpighiales,AM,FRED4,['Stalagmitis cowa']
+Garcinia oblongifolia,Garcinia,oblongifolia,Clusiaceae,Malpighiales,AM,FRED4,
+Garcinia xanthochymus,Garcinia,xanthochymus,Clusiaceae,Malpighiales,AM,Maherali et. al. 2016,"['Stalagmitis pictoria', 'Xanthochymus pictorius']"
+Garuga floribunda,Garuga,floribunda,Burseraceae,Sapindales,,,['Kunthia floribunda']
+Geissanthus vanderwerffii,Geissanthus,vanderwerffii,Primulaceae,Ericales,,,
+Genista hirsuta,Genista,hirsuta,Fabaceae,Fabales,AM,FRED4,
+Genista triacanthos,Genista,triacanthos,Fabaceae,Fabales,,,
+Gentiana andrewsii,Gentiana,andrewsii,Gentianaceae,Gentianales,,,"['Pneumonanthe andrewsii', 'Dasystephana andrewsii']"
+Geranium rotundifolium,Geranium,rotundifolium,Geraniaceae,Geraniales,AM,Maherali et. al. 2016,
+Ginkgo biloba,Ginkgo,biloba,Ginkgoaceae,Ginkgoales,AM,FRED4,['Salisburia biloba']
+Gironniera subaequalis,Gironniera,subaequalis,Cannabaceae,Rosales,NM,FRED4,['Gironniera nervosa var. subaequalis']
+Gleditsia triacanthos,Gleditsia,triacanthos,Fabaceae,Fabales,AM,FRED4,['Caesalpiniodes triacanthum']
+Glochidion eriocarpum,Glochidion,eriocarpum,Phyllanthaceae,Malpighiales,,,
+Glochidion lanceolarium,Glochidion,lanceolarium,Phyllanthaceae,Malpighiales,,,
+Gnetum gnemon,Gnetum,gnemon,Gnetaceae,Gnetales,AM,FRED4,
+Goniothalamus griffithii,Goniothalamus,griffithii,Annonaceae,Magnoliales,AM,FRED4,
+Gordonia fruticosa,Gordonia,fruticosa,Theaceae,Ericales,,,"['Laplacea fruticosa', 'Wikstroemia fruticosa']"
+Graffenrieda emarginata,Graffenrieda,emarginata,Melastomataceae,Myrtales,EcMAM,FungalRoot,
+Graffenrieda harlingii,Graffenrieda,harlingii,Melastomataceae,Myrtales,,,
+Graffenrieda uribei,Graffenrieda,uribei,Melastomataceae,Myrtales,,,
+Grias peruviana,Grias,peruviana,Lecythidaceae,Ericales,,,
+Guarea kunthiana,Guarea,kunthiana,Meliaceae,Sapindales,AM,FungalRoot,
+Guarea macrophylla,Guarea,macrophylla,Meliaceae,Sapindales,,,
+Guarea subandina,Guarea,subandina,Meliaceae,Sapindales,,,
+Gutierrezia sarothrae,Gutierrezia,sarothrae,Asteraceae,Asterales,AM,Maherali et. al. 2016,"['Xanthocephalum sarothrae', 'Solidago sarothrae']"
+Gymnosporia arbutifolia,Gymnosporia,arbutifolia,Celastraceae,Celastrales,,,"['Celastrus arbutifolius', 'Maytenus arbutifolia']"
+Hakea ceratophylla,Hakea,ceratophylla,Proteaceae,Proteales,NM,FungalRoot,['Conchium ceratophyllum']
+Hakea cyclocarpa,Hakea,cyclocarpa,Proteaceae,Proteales,,,
+Hakea linearis,Hakea,linearis,Proteaceae,Proteales,,,
+Hakea lissocarpha,Hakea,lissocarpha,Proteaceae,Proteales,NM,FungalRoot,
+Hakea oldfieldii,Hakea,oldfieldii,Proteaceae,Proteales,,,
+Hakea tuberculata,Hakea,tuberculata,Proteaceae,Proteales,,,
+Hakea varia,Hakea,varia,Proteaceae,Proteales,,,
+Halesia tetraptera,Halesia,tetraptera,Styracaceae,Ericales,,,
+Halocarpus biformis,Halocarpus,biformis,Podocarpaceae,Araucariales,AM,FRED4,"['Dacrydium biforme', 'Podocarpus biformis']"
+Halocarpus kirkii,Halocarpus,kirkii,Podocarpaceae,Araucariales,AM,FRED4,['Dacrydium kirkii']
+Hamamelis virginiana,Hamamelis,virginiana,Hamamelidaceae,Saxifragales,AM,FRED4,['Trilopus virginiana']
+Handroanthus guayacan,Handroanthus,guayacan,Bignoniaceae,Lamiales,AM,FRED4,"['Tabebuia guayacan', 'Tecoma guayacan']"
+Handroanthus ochraceus,Handroanthus,ochraceus,Bignoniaceae,Lamiales,AM,FRED4,"['Tecoma ochracea', 'Tabebuia ochracea']"
+Harpullia cupanioides,Harpullia,cupanioides,Sapindaceae,Sapindales,AM,FungalRoot,
+Hedeoma hispida,Hedeoma,hispida,Lamiaceae,Lamiales,,,"['Cunila hispida', 'Ziziphora hispida']"
+Hedera helix,Hedera,helix,Araliaceae,Apiales,AM,FRED4,
+Hedycarya arborea,Hedycarya,arborea,Monimiaceae,Laurales,AM,FRED4,
+Hedyosmum goudotianum,Hedyosmum,goudotianum,Chloranthaceae,Chloranthales,,,['Tafalla goudotiana']
+Hedyosmum purpurascens,Hedyosmum,purpurascens,Chloranthaceae,Chloranthales,,,
+Helianthemum almeriense,Helianthemum,almeriense,Cistaceae,Malvales,EcM,Maherali et. al. 2016,
+Helianthemum apenninum,Helianthemum,apenninum,Cistaceae,Malvales,EcMAM,FungalRoot,"['Helianthemum polifolium subsp. apenninum', 'Helianthemum polifolium var. apenninum', 'Cistus apenninus']"
+Helianthemum oelandicum,Helianthemum,oelandicum,Cistaceae,Malvales,,,"['Helianthemum oelandicum var. glabrum', 'Cistus oelandicus']"
+Helianthemum syriacum,Helianthemum,syriacum,Cistaceae,Malvales,,,"['Halimium syriacum', 'Cistus lavandulifolius var. syriacus', 'Cistus syriacus', 'Helianthemum racemosum var. syriacum', 'Helianthemum lavandulifolium var. syriacum']"
+Helianthus agrestis,Helianthus,agrestis,Asteraceae,Asterales,,,
+Helianthus angustifolius,Helianthus,angustifolius,Asteraceae,Asterales,,,['Discomela angustifolius']
+Helianthus annuus,Helianthus,annuus,Asteraceae,Asterales,AM,Maherali et. al. 2016,
+Helianthus argophyllus,Helianthus,argophyllus,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Helianthus annuus var. argophyllus']
+Helianthus atrorubens,Helianthus,atrorubens,Asteraceae,Asterales,,,
+Helianthus carnosus,Helianthus,carnosus,Asteraceae,Asterales,,,
+Helianthus cusickii,Helianthus,cusickii,Asteraceae,Asterales,,,
+Helianthus debilis,Helianthus,debilis,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Helianthus annuus var. debilis']
+Helianthus floridanus,Helianthus,floridanus,Asteraceae,Asterales,,,
+Helianthus giganteus,Helianthus,giganteus,Asteraceae,Asterales,,,['Helianthus angustifolius subsp. giganteus']
+Helianthus grosseserratus,Helianthus,grosseserratus,Asteraceae,Asterales,AM,FungalRoot,
+Helianthus heterophyllus,Helianthus,heterophyllus,Asteraceae,Asterales,,,['Helianthus atrorubens subsp. heterophyllus']
+Helianthus longifolius,Helianthus,longifolius,Asteraceae,Asterales,,,
+Helianthus maximiliani,Helianthus,maximiliani,Asteraceae,Asterales,AM,Maherali et. al. 2016,
+Helianthus mollis,Helianthus,mollis,Asteraceae,Asterales,AM,FungalRoot,
+Helianthus neglectus,Helianthus,neglectus,Asteraceae,Asterales,,,
+Helianthus niveus,Helianthus,niveus,Asteraceae,Asterales,AM,Maherali et. al. 2016,"['Helianthus annuus var. niveus', 'Encelia nivea']"
+Helianthus occidentalis,Helianthus,occidentalis,Asteraceae,Asterales,,,
+Helianthus pauciflorus,Helianthus,pauciflorus,Asteraceae,Asterales,AM,FungalRoot,
+Helianthus petiolaris,Helianthus,petiolaris,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Helianthus annuus subsp. petiolaris']
+Helianthus porteri,Helianthus,porteri,Asteraceae,Asterales,,,"['Gymnolomia porteri', 'Rudbeckia porteri']"
+Helianthus praecox,Helianthus,praecox,Asteraceae,Asterales,,,"['Helianthus debilis subsp. praecox', 'Helianthus cucumerifolius var. praecox']"
+Helianthus radula,Helianthus,radula,Asteraceae,Asterales,,,"['Centrocarpha radula', 'Helianthus atrorubens subsp. radula', 'Rudbeckia radula']"
+Helianthus salicifolius,Helianthus,salicifolius,Asteraceae,Asterales,,,
+Helianthus silphioides,Helianthus,silphioides,Asteraceae,Asterales,,,
+Helianthus verticillatus,Helianthus,verticillatus,Asteraceae,Asterales,,,
+Helichrysum italicum,Helichrysum,italicum,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Gnaphalium italicum']
+Helichrysum stoechas,Helichrysum,stoechas,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Gnaphalium stoechas']
+Helicia formosana,Helicia,formosana,Proteaceae,Proteales,AM,FRED4,
+Helicostylis scabra,Helicostylis,scabra,Moraceae,Rosales,AM,FRED4,['Pseudolmedia scabra']
+Helicostylis tomentosa,Helicostylis,tomentosa,Moraceae,Rosales,AM,FungalRoot,['Olmedia tomentosa']
+Helicostylis tovarensis,Helicostylis,tovarensis,Moraceae,Rosales,,,['Olmedia tovarensis']
+Heliocarpus americanus,Heliocarpus,americanus,Malvaceae,Malvales,AM,Maherali et. al. 2016,
+Heliopsis helianthoides,Heliopsis,helianthoides,Asteraceae,Asterales,NM,FungalRoot,['Buphthalmum helianthoides']
+Heptapleurum heptaphyllum,Heptapleurum,heptaphyllum,Araliaceae,Apiales,AM,FRED4,"['Aralia heptaphylla', 'Sciodaphyllum heptaphyllum', 'Schefflera heptaphylla', 'Vitis heptaphylla', 'Ampelopsis heptaphylla']"
+Heptapleurum minutistellatum,Heptapleurum,minutistellatum,Araliaceae,Apiales,AM,FRED4,['Schefflera minutistellata']
+Hesperostipa comata,Hesperostipa,comata,Poaceae,Poales,AM,FungalRoot,['Stipa comata']
+Hesperostipa spartea,Hesperostipa,spartea,Poaceae,Poales,AM,FungalRoot,['Stipa spartea']
+Heuchera richardsonii,Heuchera,richardsonii,Saxifragaceae,Saxifragales,,,['Heuchera hispida var. richardsonii']
+Hieronyma asperifolia,Hieronyma,asperifolia,Phyllanthaceae,Malpighiales,,,
+Hieronyma fendleri,Hieronyma,fendleri,Phyllanthaceae,Malpighiales,,,['Hieronyma moritziana var. fendleri']
+Hieronyma macrocarpa,Hieronyma,macrocarpa,Phyllanthaceae,Malpighiales,,,
+Hieronyma oblonga,Hieronyma,oblonga,Phyllanthaceae,Malpighiales,,,['Stilaginella oblonga']
+Hoheria lyallii,Hoheria,lyallii,Malvaceae,Malvales,AM,FRED4,"['Gaya lyallii', 'Plagianthus lyallii']"
+Hoheria sexstylosa,Hoheria,sexstylosa,Malvaceae,Malvales,AM,FRED4,
+Holcus lanatus,Holcus,lanatus,Poaceae,Poales,AM,FRED4,"['Notholcus lanatus', 'Avena lanata', 'Nothoholcus lanatus', 'Ginannia lanata']"
+Horsfieldia amygdalina,Horsfieldia,amygdalina,Myristicaceae,Magnoliales,,,"['Palala amygdalina', 'Myristica amygdalina']"
+Hosta ventricosa,Hosta,ventricosa,Asparagaceae,Asparagales,AM,FRED4,"['Niobe caerulea', 'Hemerocallis caerulea', 'Saussurea caerulea', 'Funkia caerulea', 'Hosta japonica var. caerulea', 'Funkia ovata var. caerulea']"
+Hymenopus adolphoduckei,Hymenopus,adolphoduckei,Chrysobalanaceae,Malpighiales,AM,FRED4,['Licania adolphoduckei']
+Hymenopus caudatus,Hymenopus,caudatus,Chrysobalanaceae,Malpighiales,AM,FRED4,['Licania caudata']
+Hymenopus macrophyllus,Hymenopus,macrophyllus,Chrysobalanaceae,Malpighiales,AM,FRED4,['Licania macrophylla']
+Hymenopus reticulatus,Hymenopus,reticulatus,Chrysobalanaceae,Malpighiales,AM,FRED4,['Licania reticulata']
+Hymenopus sothersiae,Hymenopus,sothersiae,Chrysobalanaceae,Malpighiales,AM,FRED4,['Licania sothersiae']
+Hymenoxys richardsonii,Hymenoxys,richardsonii,Asteraceae,Asterales,AM,FungalRoot,"['Picradenia richardsonii', 'Actinea richardsonii', 'Actinella richardsonii']"
+Hypobathrum racemosum,Hypobathrum,racemosum,Rubiaceae,Gentianales,,,"['Randia racemosa', 'Petunga racemosa']"
+Ilex laurina,Ilex,laurina,Aquifoliaceae,Aquifoliales,,,
+Ilex macropoda,Ilex,macropoda,Aquifoliaceae,Aquifoliales,,,"['Ilex montana var. macropoda', 'Ilex monticola var. macropoda', 'Ilex dubia var. macropoda', 'Ilex ambigua subsp. macropoda', 'Ilex ambigua var. macropoda']"
+Ilex opaca,Ilex,opaca,Aquifoliaceae,Aquifoliales,AM,FRED4,"['Ageria opaca', 'Ilex aquifolium var. opaca']"
+Ilex pedunculosa,Ilex,pedunculosa,Aquifoliaceae,Aquifoliales,AM,FungalRoot,
+Ilex teratopis,Ilex,teratopis,Aquifoliaceae,Aquifoliales,,,
+Ilex verticillata,Ilex,verticillata,Aquifoliaceae,Aquifoliales,AM,Maherali et. al. 2016,['Prinos verticillatus']
+Imbralyx leptobotrys,Imbralyx,leptobotrys,Fabaceae,Fabales,AM,FungalRoot,"['Fordia leptobotrys', 'Millettia leptobotrys']"
+Inga alba,Inga,alba,Fabaceae,Fabales,AM,FRED4,"['Feuilleea alba', 'Mimosa alba']"
+Inga auristellae,Inga,auristellae,Fabaceae,Fabales,AM,FRED4,
+Inga bicoloriflora,Inga,bicoloriflora,Fabaceae,Fabales,AM,FRED4,
+Inga brevipes,Inga,brevipes,Fabaceae,Fabales,AM,FRED4,['Feuilleea alata']
+Inga cayennensis,Inga,cayennensis,Fabaceae,Fabales,AM,FRED4,['Feuilleea cayennensis']
+Inga cordatoalata,Inga,cordatoalata,Fabaceae,Fabales,AM,FRED4,
+Inga extra-nodis,Inga,extra-nodis,Fabaceae,Fabales,,,
+Inga gracilifolia,Inga,gracilifolia,Fabaceae,Fabales,AM,FRED4,
+Inga huberi,Inga,huberi,Fabaceae,Fabales,AM,FRED4,
+Inga lateriflora,Inga,lateriflora,Fabaceae,Fabales,AM,FRED4,['Feuilleea lateriflora']
+Inga loubryana,Inga,loubryana,Fabaceae,Fabales,,,
+Inga macrophylla,Inga,macrophylla,Fabaceae,Fabales,AM,FRED4,"['Feuilleea macrophylla', 'Mimosa macrophylla']"
+Inga marginata,Inga,marginata,Fabaceae,Fabales,AM,FRED4,"['Inga fagifolia var. marginata', 'Feuilleea marginata']"
+Inga nobilis,Inga,nobilis,Fabaceae,Fabales,AM,Maherali et. al. 2016,['Feuilleea nobilis']
+Inga obidensis,Inga,obidensis,Fabaceae,Fabales,AM,FRED4,
+Inga paraensis,Inga,paraensis,Fabaceae,Fabales,AM,FRED4,
+Inga rubiginosa,Inga,rubiginosa,Fabaceae,Fabales,,,"['Feuilleea rubiginosa', 'Mimosa rubiginosa']"
+Inga ruiziana,Inga,ruiziana,Fabaceae,Fabales,AM,FRED4,['Feuilleea ruiziana']
+Inga splendens,Inga,splendens,Fabaceae,Fabales,AM,FRED4,"['Mimosa splendens', 'Feuilleea splendens']"
+Inga stipularis,Inga,stipularis,Fabaceae,Fabales,AM,FRED4,['Feuilleea stipularis']
+Inga suberosa,Inga,suberosa,Fabaceae,Fabales,AM,FRED4,
+Inga thibaudiana,Inga,thibaudiana,Fabaceae,Fabales,AM,FRED4,['Feuilleea thibaudiana']
+Inga umbellifera,Inga,umbellifera,Fabaceae,Fabales,AM,FRED4,"['Feuilleea umbellifera', 'Mimosa umbellifera']"
+Inga umbratica,Inga,umbratica,Fabaceae,Fabales,AM,FRED4,['Feuilleea umbratica']
+Inula conyza,Inula,conyza,Asteraceae,Asterales,AM,FRED4,
+Iris japonica,Iris,japonica,Iridaceae,Asparagales,AM,FRED4,['Evansia japonica']
+Iris versicolor,Iris,versicolor,Iridaceae,Asparagales,AM,Maherali et. al. 2016,"['Xiphion versicolor', 'Limniris versicolor']"
+Itea chinensis,Itea,chinensis,Iteaceae,Saxifragales,AM,FRED4,['Polyosma chinensis']
+Ixora intensa,Ixora,intensa,Rubiaceae,Gentianales,AM,FRED4,
+Ixora panurensis,Ixora,panurensis,Rubiaceae,Gentianales,AM,FRED4,
+Juglans mandshurica,Juglans,mandshurica,Juglandaceae,Fagales,AM,FRED4,
+Juglans nigra,Juglans,nigra,Juglandaceae,Fagales,AM,FRED4,['Wallia nigra']
+Juniperus chinensis,Juniperus,chinensis,Cupressaceae,Cupressales,AM,FRED4,['Sabina chinensis']
+Juniperus communis,Juniperus,communis,Cupressaceae,Cupressales,AM,FRED4,
+Juniperus phoenicea,Juniperus,phoenicea,Cupressaceae,Cupressales,NMAM,FungalRoot,"['Sabinella phoenicea', 'Sabina phoenicea']"
+Juniperus sabina,Juniperus,sabina,Cupressaceae,Cupressales,AM,FRED4,['Sabina vulgaris']
+Knema erratica,Knema,erratica,Myristicaceae,Magnoliales,AM,FRED4,"['Myristica longifolia var. erratica', 'Myristica erratica']"
+Knightia excelsa,Knightia,excelsa,Proteaceae,Proteales,NMAM,FRED4,['Rymandra excelsa']
+Koeleria macrantha,Koeleria,macrantha,Poaceae,Poales,AM,FRED4,"['Koeleria cristata var. macrantha', 'Aira macrantha', 'Koeleria cristata subsp. macrantha']"
+Koeleria pyramidata,Koeleria,pyramidata,Poaceae,Poales,AM,FRED4,"['Poa pyramidata', 'Koeleria cristata subsp. pyramidata', 'Koeleria cristata var. pyramidata', 'Koeleria ciliata var. pyramidata']"
+Koeleria vallesiana,Koeleria,vallesiana,Poaceae,Poales,AM,Maherali et. al. 2016,"['Airochloa vallesiana', 'Aira vallesiana', 'Poa vallesiana', 'Koeleria setacea var. glabra']"
+Koelreuteria paniculata,Koelreuteria,paniculata,Sapindaceae,Sapindales,AM,FRED4,['Sapindus paniculata']
+Krascheninnikovia ceratoides,Krascheninnikovia,ceratoides,Amaranthaceae,Caryophyllales,AM,FRED4,"['Axyris ceratoides', 'Ceratoides papposa', 'Diotis ceratoides', 'Eurotia ceratoides']"
+Kubitzkia mezii,Kubitzkia,mezii,Lauraceae,Laurales,AM,FRED4,['Systemonodaphne mezii']
+Kunzea ericoides,Kunzea,ericoides,Myrtaceae,Myrtales,EcMAM,FRED4,['Leptospermum ericoides']
+Kutchubaea oocarpa,Kutchubaea,oocarpa,Rubiaceae,Gentianales,AM,FRED4,"['Amaioua oocarpa', 'Duroia oocarpa']"
+Kutchubaea semisericea,Kutchubaea,semisericea,Rubiaceae,Gentianales,AM,FRED4,
+Kutchubaea sericantha,Kutchubaea,sericantha,Rubiaceae,Gentianales,AM,FRED4,['Einsteinia sericantha']
+Lactuca tatarica,Lactuca,tatarica,Asteraceae,Asterales,AM,FRED4,"['Lagedium tataricum', 'Wiestia tatarica', 'Mulgedium tataricum', 'Sonchus tataricus', 'Agathyrsus tataricus']"
+Ladenbergia riveroana,Ladenbergia,riveroana,Rubiaceae,Gentianales,,,"['Remijia riveroana', 'Cascarilla riveroana']"
+Lamium album,Lamium,album,Lamiaceae,Lamiales,NMAM,FRED4,
+Larix decidua,Larix,decidua,Pinaceae,Pinales,EcM,FRED4,"['Abies larix', 'Picea larix', 'Pinus larix']"
+Larix gmelinii,Larix,gmelinii,Pinaceae,Pinales,EcMAM,FRED4,['Abies gmelinii']
+Larix kaempferi,Larix,kaempferi,Pinaceae,Pinales,EcM,FRED4,"['Abies kaempferi', 'Pinus kaempferi', 'Pseudolarix kaempferi', 'Laricopsis kaempferi']"
+Lathyrus venosus,Lathyrus,venosus,Fabaceae,Fabales,,,
+Launaea arborescens,Launaea,arborescens,Asteraceae,Asterales,,,['Zollikoferia arborescens']
+Laurelia novae-zelandiae,Laurelia,novae-zelandiae,Atherospermataceae,Laurales,AM,FRED4,"['Atherosperma novae-zelandiae', 'Pavonia novozelandiae']"
+Lavandula multifida,Lavandula,multifida,Lamiaceae,Lamiales,AM,FRED4,
+Leonia glycycarpa,Leonia,glycycarpa,Violaceae,Malpighiales,,,['Theophrasta glycycarpa']
+Lepidium densiflorum,Lepidium,densiflorum,Brassicaceae,Brassicales,NM,Maherali et. al. 2016,
+Lepidothamnus intermedius,Lepidothamnus,intermedius,Podocarpaceae,Araucariales,AM,FRED4,['Dacrydium intermedium']
+Lepisanthes senegalensis,Lepisanthes,senegalensis,Sapindaceae,Sapindales,AM,FungalRoot,"['Sapindus senegalensis', 'Aphania senegalensis']"
+Leptecophylla juniperina,Leptecophylla,juniperina,Ericaceae,Ericales,ErM,FRED4,"['Styphelia juniperina', 'Epacris juniperina', 'Cyathodes juniperina']"
+Leptobalanus granvillei,Leptobalanus,granvillei,Chrysobalanaceae,Malpighiales,AM,FRED4,['Licania granvillei']
+Leptobalanus latus,Leptobalanus,latus,Chrysobalanaceae,Malpighiales,AM,FRED4,['Licania lata']
+Leptobalanus longistylus,Leptobalanus,longistylus,Chrysobalanaceae,Malpighiales,AM,FRED4,"['Licania longistyla', 'Moquilea longistyla']"
+Leptobalanus octandrus,Leptobalanus,octandrus,Chrysobalanaceae,Malpighiales,AM,FRED4,"['Licania octandra', 'Hirtella octandra']"
+Leptobalanus sprucei,Leptobalanus,sprucei,Chrysobalanaceae,Malpighiales,AM,FRED4,"['Moquilea sprucei', 'Licania sprucei']"
+Leptospermum scoparium,Leptospermum,scoparium,Myrtaceae,Myrtales,EcMAM,FRED4,"['Melaleuca scoparia', 'Philadelphus scoparius']"
+Lespedeza bicolor,Lespedeza,bicolor,Fabaceae,Fabales,AM,FRED4,
+Lespedeza capitata,Lespedeza,capitata,Fabaceae,Fabales,AM,Maherali et. al. 2016,['Despeleza capitata']
+Lespedeza davurica,Lespedeza,davurica,Fabaceae,Fabales,,,
+Lespedeza thunbergii,Lespedeza,thunbergii,Fabaceae,Fabales,EcMAM,FungalRoot,['Desmodium thunbergii']
+Leymus chinensis,Leymus,chinensis,Poaceae,Poales,AM,FRED4,"['Agropyron chinense', 'Aneurolepidium chinense', 'Elymus chinensis', 'Triticum chinense']"
+Liatris aspera,Liatris,aspera,Asteraceae,Asterales,AM,Maherali et. al. 2016,"['Lacinaria scariosa var. aspera', 'Lacinaria aspera']"
+Licania bracteata,Licania,bracteata,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Licania gracilipes,Licania,gracilipes,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Licania harlingii,Licania,harlingii,Chrysobalanaceae,Malpighiales,,,
+Licania hypoleuca,Licania,hypoleuca,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Licania irwinii,Licania,irwinii,Chrysobalanaceae,Malpighiales,,,
+Licania micrantha,Licania,micrantha,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Licania niloi,Licania,niloi,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Licania ovalifolia,Licania,ovalifolia,Chrysobalanaceae,Malpighiales,,,
+Licania parviflora,Licania,parviflora,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Licania rodriguesii,Licania,rodriguesii,Chrysobalanaceae,Malpighiales,AM,FRED4,
+Licaria chrysophylla,Licaria,chrysophylla,Lauraceae,Laurales,AM,FRED4,"['Misanteca chrysophylla', 'Acrodiclidium chrysophyllum']"
+Licaria guianensis,Licaria,guianensis,Lauraceae,Laurales,AM,FRED4,
+Licaria hirsuta,Licaria,hirsuta,Lauraceae,Laurales,AM,FRED4,
+Licaria macrophylla,Licaria,macrophylla,Lauraceae,Laurales,AM,FRED4,"['Misanteca macrophylla', 'Acrodiclidium macrophyllum']"
+Licaria oppositifolia,Licaria,oppositifolia,Lauraceae,Laurales,AM,FRED4,"['Misanteca oppositifolia', 'Acrodiclidium oppositifolium']"
+Lindera benzoin,Lindera,benzoin,Lauraceae,Laurales,AM,FRED4,"['Ozanthes benzoin', 'Laurus benzoin']"
+Lindera communis,Lindera,communis,Lauraceae,Laurales,AM,FRED4,['Benzoin commune']
+Lindera metcalfiana,Lindera,metcalfiana,Lauraceae,Laurales,NM,FungalRoot,
+Lindera obtusiloba,Lindera,obtusiloba,Lauraceae,Laurales,AM,FRED4,['Benzoin obtusilobum']
+Linum lewisii,Linum,lewisii,Linaceae,Malpighiales,AM,FRED4,"['Adenolinum lewisii', 'Linum perenne subsp. lewisii', 'Linum perenne var. lewisii', 'Linum sibiricum var. lewisii']"
+Liquidambar formosana,Liquidambar,formosana,Altingiaceae,Saxifragales,AM,FRED4,
+Liquidambar gracilipes,Liquidambar,gracilipes,Altingiaceae,Saxifragales,,,['Altingia gracilipes']
+Liquidambar obovata,Liquidambar,obovata,Altingiaceae,Saxifragales,,,['Altingia obovata']
+Liquidambar styraciflua,Liquidambar,styraciflua,Altingiaceae,Saxifragales,AM,FRED4,
+Liriodendron chinense,Liriodendron,chinense,Magnoliaceae,Magnoliales,AM,FRED4,['Liriodendron tulipifera var. chinense']
+Liriodendron tulipifera,Liriodendron,tulipifera,Magnoliaceae,Magnoliales,AM,FRED4,['Tulipifera liriodendrum']
+Lithocarpus bacgiangensis,Lithocarpus,bacgiangensis,Fagaceae,Fagales,,,['Pasania bacgiangensis']
+Lithocarpus chiungchungensis,Lithocarpus,chiungchungensis,Fagaceae,Fagales,EcM,FRED4,
+Lithocarpus cleistocarpus,Lithocarpus,cleistocarpus,Fagaceae,Fagales,EcM,FRED4,"['Synaedrys cleistocarpa', 'Quercus cleistocarpa', 'Pasania cleistocarpa']"
+Lithocarpus clementianus,Lithocarpus,clementianus,Fagaceae,Fagales,EcM,FRED4,"['Pasania clementiana', 'Quercus clementiana', 'Synaedrys clementiana']"
+Lithocarpus confertus,Lithocarpus,confertus,Fagaceae,Fagales,EcM,FRED4,
+Lithocarpus elegans,Lithocarpus,elegans,Fagaceae,Fagales,,,"['Quercus elegans', 'Lithocarpus spicatus var. elegans']"
+Lithocarpus fenestratus,Lithocarpus,fenestratus,Fagaceae,Fagales,EcM,FRED4,"['Pasania fenestrata', 'Synaedrys fenestrata', 'Quercus fenestrata']"
+Lithocarpus fohaiensis,Lithocarpus,fohaiensis,Fagaceae,Fagales,,,['Pasania fohaiensis']
+Lithocarpus lampadarius,Lithocarpus,lampadarius,Fagaceae,Fagales,EcM,FRED4,"['Pasania lampadaria', 'Quercus lampadaria', 'Synaedrys lampadaria']"
+Lithocarpus rigidus,Lithocarpus,rigidus,Fagaceae,Fagales,EcM,FRED4,
+Lithocarpus variolosus,Lithocarpus,variolosus,Fagaceae,Fagales,,,"['Quercus variolosa', 'Synaedrys variolosa', 'Pasania variolosa']"
+Litsea baviensis,Litsea,baviensis,Lauraceae,Laurales,AM,FRED4,
+Litsea cubeba,Litsea,cubeba,Lauraceae,Laurales,AM,FRED4,"['Malapoenna cubeba', 'Cubeba pipereta', 'Benzoin cubeba', 'Daphnidium cubeba', 'Tetranthera cubeba', 'Laurus cubeba', 'Persea cubeba']"
+Litsea elongata,Litsea,elongata,Lauraceae,Laurales,AM,FRED4,"['Malapoenna elongata', 'Tetranthera elongata', 'Daphnidium elongatum']"
+Litsea glutinosa,Litsea,glutinosa,Lauraceae,Laurales,AM,FungalRoot,['Sebifera glutinosa']
+Litsea ichangensis,Litsea,ichangensis,Lauraceae,Laurales,AM,FRED4,
+Litsea martabanica,Litsea,martabanica,Lauraceae,Laurales,,,['Tetranthera martabanica']
+Litsea mollis,Litsea,mollis,Lauraceae,Laurales,,,
+Litsea panamanja,Litsea,panamanja,Lauraceae,Laurales,AM,FungalRoot,"['Malapoenna panamonja', 'Tetranthera panamanja']"
+Litsea salicifolia,Litsea,salicifolia,Lauraceae,Laurales,AM,FungalRoot,['Tetranthera salicifolia']
+Litsea szemaois,Litsea,szemaois,Lauraceae,Laurales,AM,FRED4,"['Litsea baviensis var. szemaois', 'Litsea pierrei var. szemaois']"
+Litsea umbellata,Litsea,umbellata,Lauraceae,Laurales,,,['Hexanthus umbellatus']
+Litsea verticillata,Litsea,verticillata,Lauraceae,Laurales,AM,FRED4,
+Lolium arundinaceum,Lolium,arundinaceum,Poaceae,Poales,AM,FRED4,"['Bromus arundinaceus', 'Schedonorus arundinaceus', 'Festuca elatior subsp. arundinacea', 'Festuca elatior var. arundinacea', 'Festuca arundinacea']"
+Lolium perenne,Lolium,perenne,Poaceae,Poales,EcMAM,FRED4,['Festuca perennis']
+Lomaria discolor,Lomaria,discolor,Blechnaceae,Polypodiales,AM,FRED4,
+Lonicera chrysantha,Lonicera,chrysantha,Caprifoliaceae,Dipsacales,AM,FRED4,"['Caprifolium chrysanthum', 'Xylosteon chrysanthum', 'Lonicera xylosteum var. chrysantha']"
+Lonicera maackii,Lonicera,maackii,Caprifoliaceae,Dipsacales,AM,FRED4,['Xylosteon maackii']
+Lotus corniculatus,Lotus,corniculatus,Fabaceae,Fabales,NMAM,FRED4,
+Lupinus perennis,Lupinus,perennis,Fabaceae,Fabales,,,
+Lygodesmia juncea,Lygodesmia,juncea,Asteraceae,Asterales,AM,FRED4,['Prenanthes juncea']
+Macaranga sampsonii,Macaranga,sampsonii,Euphorbiaceae,Malpighiales,AM,FRED4,
+Machilus breviflora,Machilus,breviflora,Lauraceae,Laurales,AM,FRED4,
+Machilus kwangtungensis,Machilus,kwangtungensis,Lauraceae,Laurales,AM,FRED4,['Persea kwangtungensis']
+Machilus nanmu,Machilus,nanmu,Lauraceae,Laurales,AM,FRED4,"['Persea nanmu', 'Phoebe nanmu']"
+Machilus oculodracontis,Machilus,oculodracontis,Lauraceae,Laurales,AM,FRED4,['Persea oculodracontis']
+Machilus robusta,Machilus,robusta,Lauraceae,Laurales,AM,FRED4,
+Machilus rufipes,Machilus,rufipes,Lauraceae,Laurales,,,['Persea rufipes']
+Machilus shweliensis,Machilus,shweliensis,Lauraceae,Laurales,AM,FRED4,['Persea shweliensis']
+Machilus tenuipilis,Machilus,tenuipilis,Lauraceae,Laurales,AM,FungalRoot,['Persea tenuipilis']
+Machilus velutina,Machilus,velutina,Lauraceae,Laurales,AM,FRED4,
+Macropanax undulatus,Macropanax,undulatus,Araliaceae,Apiales,AM,FRED4,"['Hedera undulata', 'Paratropia undulata']"
+Madhuca endertii,Madhuca,endertii,Sapotaceae,Ericales,AM,FRED4,
+Magnolia acuminata,Magnolia,acuminata,Magnoliaceae,Magnoliales,AM,FRED4,"['Kobus acuminata', 'Tulipastrum acuminatum', 'Yulania acuminata', 'Magnolia virginiana var. acuminata', 'Magnolia umbrella var. acuminata']"
+Magnolia baillonii,Magnolia,baillonii,Magnoliaceae,Magnoliales,AM,FRED4,"['Michelia baillonii', 'Paramichelia baillonii', 'Aromadendron baillonii']"
+Magnolia balansae,Magnolia,balansae,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia balansae']
+Magnolia carsonii,Magnolia,carsonii,Magnoliaceae,Magnoliales,AM,FRED4,['Aromadendron carsonii']
+Magnolia cavaleriei,Magnolia,cavaleriei,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia cavaleriei']
+Magnolia champaca,Magnolia,champaca,Magnoliaceae,Magnoliales,AM,FRED4,"['Michelia champaca', 'Michelia tsiampacca var. champaca']"
+Magnolia championii,Magnolia,championii,Magnoliaceae,Magnoliales,AM,FRED4,"['Lirianthe championii', 'Magnolia liliifera var. championii', 'Magnolia pumila var. championii']"
+Magnolia chapensis,Magnolia,chapensis,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia chapensis']
+Magnolia dandyi,Magnolia,dandyi,Magnoliaceae,Magnoliales,AM,FRED4,['Manglietia dandyi']
+Magnolia denudata,Magnolia,denudata,Magnoliaceae,Magnoliales,AM,FRED4,"['Yulania denudata', 'Magnolia purpurea var. denudata']"
+Magnolia ernestii,Magnolia,ernestii,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia wilsonii']
+Magnolia fulva,Magnolia,fulva,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia fulva']
+Magnolia grandiflora,Magnolia,grandiflora,Magnoliaceae,Magnoliales,AM,FRED4,
+Magnolia kobus,Magnolia,kobus,Magnoliaceae,Magnoliales,AM,FRED4,['Yulania kobus']
+Magnolia lotungensis,Magnolia,lotungensis,Magnoliaceae,Magnoliales,AM,FRED4,"['Parakmeria lotungensis', 'Magnolia nitida var. lotungensis']"
+Magnolia macclurei,Magnolia,macclurei,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia macclurei']
+Magnolia macrophylla,Magnolia,macrophylla,Magnoliaceae,Magnoliales,AM,FRED4,['Metamagnolia macrophylla']
+Magnolia maudiae,Magnolia,maudiae,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia maudiae']
+Magnolia odora,Magnolia,odora,Magnoliaceae,Magnoliales,AM,FRED4,"['Michelia odora', 'Tsoongiodendron odorum']"
+Magnolia opipara,Magnolia,opipara,Magnoliaceae,Magnoliales,AM,FRED4,['Michelia opipara']
+Magnolia stellata,Magnolia,stellata,Magnoliaceae,Magnoliales,AM,FRED4,"['Magnolia kobus f. stellata', 'Talauma stellata', 'Buergeria stellata', 'Yulania stellata', 'Magnolia kobus var. stellata']"
+Magnolia tripetala,Magnolia,tripetala,Magnoliaceae,Magnoliales,AM,FRED4,"['Magnolia virginiana var. tripetala', 'Houpoea tripetala', 'Magnolia umbrella var. tripetala']"
+Magnolia virginiana,Magnolia,virginiana,Magnoliaceae,Magnoliales,AM,FRED4,
+Magnolia yunnanensis,Magnolia,yunnanensis,Magnoliaceae,Magnoliales,AM,FRED4,"['Parakmeria yunnanensis', 'Pachylarnax yunnanensis']"
+Magnolia yuyuanensis,Magnolia,yuyuanensis,Magnoliaceae,Magnoliales,AM,FRED4,['Manglietia yuyuanensis']
+Mallotus paniculatus,Mallotus,paniculatus,Euphorbiaceae,Malpighiales,AM,FRED4,"['Croton paniculatus', 'Rottlera paniculata']"
+Malus baccata,Malus,baccata,Rosaceae,Rosales,AM,FRED4,"['Malus microcarpa baccata', 'Sinomalus baccata', 'Pyrus baccata']"
+Manglietia paruicula,Manglietia,paruicula,Magnoliaceae,Magnoliales,AM,FRED4,
+Manoao colensoi,Manoao,colensoi,Podocarpaceae,Araucariales,AM,FRED4,"['Lagarostrobos colensoi', 'Lepidothamnus colensoi', 'Dacrydium colensoi']"
+Maquira calophylla,Maquira,calophylla,Moraceae,Rosales,AM,FRED4,"['Perebea calophylla', 'Olmedioperebea calophylla', 'Olmedia calophylla']"
+Maquira coriacea,Maquira,coriacea,Moraceae,Rosales,AM,FRED4,['Pseudolmedia coriacea']
+Maquira sclerophylla,Maquira,sclerophylla,Moraceae,Rosales,AM,FRED4,['Olmedioperebea sclerophylla']
+Matayba inelegans,Matayba,inelegans,Sapindaceae,Sapindales,,,
+Matayba peruviana,Matayba,peruviana,Sapindaceae,Sapindales,,,
+Matteuccia struthiopteris,Matteuccia,struthiopteris,Onocleaceae,Polypodiales,AM,FRED4,
+Maytenus schippii,Maytenus,schippii,Celastraceae,Celastrales,AM,FRED4,['Monteverdia schippii']
+Medicago minima,Medicago,minima,Fabaceae,Fabales,AM,FRED4,"['Spirocarpus minimus', 'Medicago polymorpha var. minima']"
+Medicago ruthenica,Medicago,ruthenica,Fabaceae,Fabales,AM,FRED4,"['Trigonella ruthenica', 'Turukhania ruthenica', 'Pocockia ruthenica', 'Melilotoides ruthenica', 'Melissitus ruthenicus']"
+Medicago sativa,Medicago,sativa,Fabaceae,Fabales,AM,FRED4,['Medica sativa']
+Melicope pteleifolia,Melicope,pteleifolia,Rutaceae,Sapindales,AM,FRED4,"['Euodia pteleifolia', 'Zanthoxylum pteleifolium']"
+Melicytus ramiflorus,Melicytus,ramiflorus,Violaceae,Malpighiales,AM,FRED4,
+Melilotus officinalis,Melilotus,officinalis,Fabaceae,Fabales,AM,FRED4,"['Trifolium officinale', 'Medicago officinalis', 'Sertula officinalis', 'Brachylobus officinalis', 'Trigonella officinalis']"
+Memecylon nigrescens,Memecylon,nigrescens,Melastomataceae,Myrtales,AM,FRED4,
+Meriania franciscana,Meriania,franciscana,Melastomataceae,Myrtales,,,
+Metasequoia glyptostroboides,Metasequoia,glyptostroboides,Cupressaceae,Cupressales,AM,FRED4,['Sequoia glyptostroboides']
+Metrosideros diffusa,Metrosideros,diffusa,Myrtaceae,Myrtales,AM,FRED4,"['Melaleuca diffusa', 'Nania diffusa']"
+Metrosideros excelsa,Metrosideros,excelsa,Myrtaceae,Myrtales,AM,FRED4,
+Metrosideros fulgens,Metrosideros,fulgens,Myrtaceae,Myrtales,AM,FRED4,
+Metrosideros robusta,Metrosideros,robusta,Myrtaceae,Myrtales,AM,FRED4,['Nania robusta']
+Metrosideros umbellata,Metrosideros,umbellata,Myrtaceae,Myrtales,AM,FRED4,['Agalmanthus umbellata']
+Mezilaurus ita-uba,Mezilaurus,ita-uba,Lauraceae,Laurales,AM,FRED4,"['Endiandra ita-uba', 'Acrodiclidium ita-uba', 'Mezia ita-uba', 'Silvia ita-uba', 'Silvia ita-uba']"
+Miconia calophylla,Miconia,calophylla,Melastomataceae,Myrtales,,,"['Acinodendron calophyllum', 'Cremanium calophyllum']"
+Miconia crebribullata,Miconia,crebribullata,Melastomataceae,Myrtales,,,
+Miconia dolichorrhyncha,Miconia,dolichorrhyncha,Melastomataceae,Myrtales,,,['Acinodendron dolichorrhynchum']
+Miconia jahnii,Miconia,jahnii,Melastomataceae,Myrtales,,,
+Miconia punctata,Miconia,punctata,Melastomataceae,Myrtales,,,"['Acinodendron punctatum', 'Melastoma punctatum', 'Eurychaenia punctata']"
+Miconia radula,Miconia,radula,Melastomataceae,Myrtales,,,['Acinodendron radula']
+Microbiota decussata,Microbiota,decussata,Cupressaceae,Cupressales,AM,FRED4,['Platycladus decussata']
+Microcos paniculata,Microcos,paniculata,Malvaceae,Malvales,AM,FRED4,
+Micromelum integerrimum,Micromelum,integerrimum,Rutaceae,Sapindales,,,"['Micromelum pubescens var. integerrimum', 'Bergera integerrima']"
+Micropholis casiquiarensis,Micropholis,casiquiarensis,Sapotaceae,Ericales,AM,FRED4,
+Micropholis cylindrocarpa,Micropholis,cylindrocarpa,Sapotaceae,Ericales,AM,FRED4,"['Sideroxylon cylindrocarpon', 'Mastichodendron cylindrocarpon', 'Pouteria cylindrocarpa']"
+Micropholis egensis,Micropholis,egensis,Sapotaceae,Ericales,AM,FRED4,"['Sideroxylon egense', 'Pouteria egensis', 'Sideroxylon rugosum var. egense', 'Bumelia egensis']"
+Micropholis guyanensis,Micropholis,guyanensis,Sapotaceae,Ericales,AM,FRED4,['Sideroxylon guyanense']
+Micropholis mensalis,Micropholis,mensalis,Sapotaceae,Ericales,AM,FRED4,['Pouteria mensalis']
+Micropholis trunciflora,Micropholis,trunciflora,Sapotaceae,Ericales,AM,FRED4,
+Micropholis venulosa,Micropholis,venulosa,Sapotaceae,Ericales,AM,FRED4,"['Pouteria venulosa', 'Sideroxylon venulosum', 'Xantolis venulosa']"
+Microtropis discolor,Microtropis,discolor,Celastraceae,Celastrales,AM,FRED4,['Cassine discolor']
+Millettia leptobotrya,Millettia,leptobotrya,Fabaceae,Fabales,AM,FRED4,
+Mitrephora tomentosa,Mitrephora,tomentosa,Annonaceae,Magnoliales,,,['Kinginda tomentosa']
+Monarda fistulosa,Monarda,fistulosa,Lamiaceae,Lamiales,AM,FungalRoot,
+Monoon simiarum,Monoon,simiarum,Annonaceae,Magnoliales,,,"['Polyalthia simiarum', 'Unona simiarum', 'Guatteria simiarum']"
+Morus insignis,Morus,insignis,Moraceae,Rosales,,,
+Munroa christianii-bernardii,Munroa,christianii-bernardii,Poaceae,Poales,,,
+Musineon divaricatum,Musineon,divaricatum,Apiaceae,Apiales,,,"['Marathrum divaricatum', 'Seseli divaricatum', 'Adorium divaricatum']"
+Myrcia bracteata,Myrcia,bracteata,Myrtaceae,Myrtales,AM,FRED4,['Eugenia bracteata']
+Myrcia caudata,Myrcia,caudata,Myrtaceae,Myrtales,AM,FRED4,['Marlierea caudata']
+Myrcia citrifolia,Myrcia,citrifolia,Myrtaceae,Myrtales,AM,FRED4,"['Myrtus citrifolia', 'Aulomyrcia citrifolia']"
+Myrcia crebra,Myrcia,crebra,Myrtaceae,Myrtales,AM,FRED4,['Calyptranthes crebra']
+Myrcia cuspidata,Myrcia,cuspidata,Myrtaceae,Myrtales,AM,FRED4,"['Chytraculia cuspidata', 'Calyptranthes cuspidata']"
+Myrcia fenestrata,Myrcia,fenestrata,Myrtaceae,Myrtales,AM,FRED4,
+Myrcia ferruginea,Myrcia,ferruginea,Myrtaceae,Myrtales,AM,FRED4,"['Eugenia ferruginea', 'Marlierea ferruginea', 'Krugia ferruginea', 'Myrtus ferruginea']"
+Myrcia grandis,Myrcia,grandis,Myrtaceae,Myrtales,AM,FRED4,
+Myrcia integra,Myrcia,integra,Myrtaceae,Myrtales,AM,FRED4,
+Myrcia neospeciosa,Myrcia,neospeciosa,Myrtaceae,Myrtales,AM,FRED4,['Calyptranthes speciosa']
+Myrcia paivae,Myrcia,paivae,Myrtaceae,Myrtales,AM,FRED4,
+Myrcia servata,Myrcia,servata,Myrtaceae,Myrtales,AM,FRED4,
+Myrcia splendens,Myrcia,splendens,Myrtaceae,Myrtales,AM,FRED4,['Myrtus splendens']
+Myrcia subsericea,Myrcia,subsericea,Myrtaceae,Myrtales,AM,FRED4,
+Myrcia sylvatica,Myrcia,sylvatica,Myrtaceae,Myrtales,AM,FRED4,"['Myrtus sylvatica', 'Myrcia ambigua var. sylvatica']"
+Myrcia umbraticola,Myrcia,umbraticola,Myrtaceae,Myrtales,AM,FRED4,"['Marlierea umbraticola', 'Myrtus umbraticola']"
+Myrcianthes rhopaloides,Myrcianthes,rhopaloides,Myrtaceae,Myrtales,,,"['Eugenia rhopaloides', 'Myrtus rhopaloides']"
+Myrciaria floribunda,Myrciaria,floribunda,Myrtaceae,Myrtales,AM,FRED4,"['Eugenia floribunda', 'Myrtus floribunda']"
+Myrciaria tenella,Myrciaria,tenella,Myrtaceae,Myrtales,AM,FRED4,['Eugenia tenella']
+Myrica pubescens,Myrica,pubescens,Myricaceae,Fagales,,,['Morella pubescens']
+Myriocarpa stipitata,Myriocarpa,stipitata,Urticaceae,Rosales,,,
+Myrsine andina,Myrsine,andina,Primulaceae,Ericales,,,['Rapanea andina']
+Myrsine australis,Myrsine,australis,Primulaceae,Ericales,AM,FRED4,"['Rapanea australis', 'Suttonia australis']"
+Myrsine coriacea,Myrsine,coriacea,Primulaceae,Ericales,AM,FRED4,"['Rapanea coriacea', 'Samara coriacea', 'Anguillaria coriacea', 'Tinus coriacea', 'Ardisia coriacea']"
+Myrsine divaricata,Myrsine,divaricata,Primulaceae,Ericales,AM,FRED4,['Rapanea divaricata']
+Myrsine seguinii,Myrsine,seguinii,Primulaceae,Ericales,AM,FRED4,['Athruphyllum seguinii']
+Myrtus communis,Myrtus,communis,Myrtaceae,Myrtales,AM,FRED4,
+Mytilaria laosensis,Mytilaria,laosensis,Hamamelidaceae,Saxifragales,,,
+Nabalus tatarinowii,Nabalus,tatarinowii,Asteraceae,Asterales,AM,FRED4,['Prenanthes tatarinowii']
+Nageia nagi,Nageia,nagi,Podocarpaceae,Araucariales,AM,FRED4,"['Morella nagi', 'Podocarpus nagi', 'Decussocarpus nagi', 'Myrica nagi']"
+Nassella viridula,Nassella,viridula,Poaceae,Poales,AM,FungalRoot,['Stipa viridula']
+Naucleopsis caloneura,Naucleopsis,caloneura,Moraceae,Rosales,AM,FRED4,"['Ogcodeia caloneura', 'Olmedia caloneura']"
+Naucleopsis francisci,Naucleopsis,francisci,Moraceae,Rosales,,,
+Naucleopsis imitans,Naucleopsis,imitans,Moraceae,Rosales,AM,FRED4,['Ogcodeia imitans']
+Naucleopsis insculptula,Naucleopsis,insculptula,Moraceae,Rosales,AM,FRED4,
+Naucleopsis krukovii,Naucleopsis,krukovii,Moraceae,Rosales,AM,FRED4,['Pseudolmedia krukovii']
+Naucleopsis ternstroemiiflora,Naucleopsis,ternstroemiiflora,Moraceae,Rosales,AM,FRED4,['Ogcodeia ternstroemiiflora']
+Neolitsea cassia,Neolitsea,cassia,Lauraceae,Laurales,AM,FRED4,"['Laurus cassia', 'Balanopsis cassia', 'Camphorina cassia', 'Persea cassia', 'Cinnamomum cassia']"
+Neolitsea phanerophlebia,Neolitsea,phanerophlebia,Lauraceae,Laurales,AM,FRED4,
+Neomyrtus pedunculata,Neomyrtus,pedunculata,Myrtaceae,Myrtales,AM,FRED4,['Myrtus pedunculata']
+Neopanax arboreus,Neopanax,arboreus,Araliaceae,Apiales,AM,FRED4,"['Pseudopanax arboreus', 'Panax arboreus', 'Nothopanax arboreus']"
+Neopanax colensoi,Neopanax,colensoi,Araliaceae,Apiales,AM,FRED4,"['Nothopanax colensoi', 'Panax colensoi', 'Pseudopanax colensoi']"
+Nephelium lappaceum,Nephelium,lappaceum,Sapindaceae,Sapindales,AM,FRED4,
+Nerium oleander,Nerium,oleander,Apocynaceae,Gentianales,NMAM,FRED4,
+Nestegis lanceolata,Nestegis,lanceolata,Oleaceae,Lamiales,AM,FRED4,
+Noronhia mildbraedii,Noronhia,mildbraedii,Oleaceae,Lamiales,,,"['Chionanthus mildbraedii', 'Olea mildbraedii', 'Campanolea mildbraedii']"
+Nothofagus fusca,Nothofagus,fusca,Nothofagaceae,Fagales,EcMAM,FRED4,"['Fagus fusca', 'Fuscospora fusca']"
+Nothofagus menziesii,Nothofagus,menziesii,Nothofagaceae,Fagales,AM,FRED4,"['Fagus menziesii', 'Lophozonia menziesii']"
+Nothofagus obliqua,Nothofagus,obliqua,Nothofagaceae,Fagales,EcM,FRED4,"['Fagus obliqua', 'Lophozonia obliqua']"
+Nothofagus solandri,Nothofagus,solandri,Nothofagaceae,Fagales,EcMAM,FRED4,"['Fagus solandri', 'Fuscospora solandri']"
+Nyssa aquatica,Nyssa,aquatica,Nyssaceae,Cornales,,,
+Nyssa sylvatica,Nyssa,sylvatica,Nyssaceae,Cornales,AM,FRED4,['Nyssa multiflora var. sylvatica']
+Ocotea aciphylla,Ocotea,aciphylla,Lauraceae,Laurales,AM,FRED4,['Oreodaphne aciphylla']
+Ocotea amazonica,Ocotea,amazonica,Lauraceae,Laurales,AM,FRED4,['Oreodaphne amazonica']
+Ocotea andina,Ocotea,andina,Lauraceae,Laurales,,,
+Ocotea argyrophylla,Ocotea,argyrophylla,Lauraceae,Laurales,AM,FRED4,
+Ocotea aurantiodora,Ocotea,aurantiodora,Lauraceae,Laurales,AM,FRED4,"['Laurus aurantiodora', 'Mespilodaphne aurantiodora', 'Nectandra aurantiodora']"
+Ocotea boissieriana,Ocotea,boissieriana,Lauraceae,Laurales,AM,FRED4,['Oreodaphne boissieriana']
+Ocotea cujumary,Ocotea,cujumary,Lauraceae,Laurales,AM,FRED4,"['Aydendron cujumary', 'Aniba cujumary', 'Alseodaphne cujumary']"
+Ocotea cuneifolia,Ocotea,cuneifolia,Lauraceae,Laurales,,,['Laurus cuneifolia']
+Ocotea infrafoveolata,Ocotea,infrafoveolata,Lauraceae,Laurales,,,
+Ocotea lancifolia,Ocotea,lancifolia,Lauraceae,Laurales,AM,FRED4,"['Oreodaphne lancifolia', 'Persea lancifolia']"
+Ocotea myriantha,Ocotea,myriantha,Lauraceae,Laurales,AM,FRED4,['Oreodaphne myriantha']
+Ocotea nigra,Ocotea,nigra,Lauraceae,Laurales,,,
+Ocotea nigrescens,Ocotea,nigrescens,Lauraceae,Laurales,AM,FRED4,
+Ocotea olivacea,Ocotea,olivacea,Lauraceae,Laurales,AM,FRED4,
+Ocotea pauciflora,Ocotea,pauciflora,Lauraceae,Laurales,AM,FRED4,['Oreodaphne pauciflora']
+Ocotea pedanomischa,Ocotea,pedanomischa,Lauraceae,Laurales,,,
+Ocotea percurrens,Ocotea,percurrens,Lauraceae,Laurales,AM,FRED4,
+Ocotea rotundata,Ocotea,rotundata,Lauraceae,Laurales,,,
+Ocotea scabrella,Ocotea,scabrella,Lauraceae,Laurales,AM,FRED4,
+Ocotea splendens,Ocotea,splendens,Lauraceae,Laurales,AM,FRED4,['Oreodaphne splendens']
+Oenothera biennis,Oenothera,biennis,Onagraceae,Myrtales,AM,Maherali et. al. 2016,"['Oenothera communis proles biennis', 'Brunyera biennis', 'Onagra biennis']"
+Olea europaea,Olea,europaea,Oleaceae,Lamiales,AM,Maherali et. al. 2016,
+Olearia avicenniaefolia,Olearia,avicenniaefolia,Asteraceae,Asterales,AM,FRED4,
+Olearia rani,Olearia,rani,Asteraceae,Asterales,AM,FRED4,"['Brachyglottis rani', 'Aster rani']"
+Onoclea sensibilis,Onoclea,sensibilis,Onocleaceae,Polypodiales,AM,FungalRoot,"['Angiopteris sensibilis', 'Calypterium sensibile', 'Riedlea sensibilis', 'Pterinodes sensibilis']"
+Oreocnide frutescens,Oreocnide,frutescens,Urticaceae,Rosales,AM,FRED4,"['Villebrunea frutescens', 'Boehmeria frutescens', 'Urtica frutescens']"
+Oreopanax sessiliflorus,Oreopanax,sessiliflorus,Araliaceae,Apiales,,,['Hedera sessiliflora']
+Orophea creaghii,Orophea,creaghii,Annonaceae,Magnoliales,AM,FRED4,['Mezzettiopsis creaghii']
+Orthocarpus luteus,Orthocarpus,luteus,Orobanchaceae,Lamiales,NMAM,FungalRoot,
+Osmanthus didymopetalus,Osmanthus,didymopetalus,Oleaceae,Lamiales,AM,FRED4,
+Osmunda japonica,Osmunda,japonica,Osmundaceae,Osmundales,AM,FRED4,"['Osmunda regalis var. japonica', 'Osmunda regalis subsp. japonica', 'Osmundastrum japonicum']"
+Osyris alba,Osyris,alba,Santalaceae,Santalales,NMAM,FungalRoot,
+Oxytropis sericea,Oxytropis,sericea,Fabaceae,Fabales,NM,FungalRoot,"['Aragallus lambertii var. sericeus', 'Aragallus sericeus', 'Oxytropis lambertii var. sericea', 'Spiesia lambertii var. sericea']"
+Pachira insignis,Pachira,insignis,Malvaceae,Malvales,AM,FRED4,['Carolinea insignis']
+Pachira macrocalyx,Pachira,macrocalyx,Malvaceae,Malvales,AM,FRED4,"['Bombacopsis macrocalyx', 'Bombax macrocalyx']"
+Pachira minor,Pachira,minor,Malvaceae,Malvales,AM,FRED4,"['Carolinea minor', 'Rhodognaphalopsis minor', 'Bombax minus', 'Pochota minor']"
+Pagamea macrophylla,Pagamea,macrophylla,Rubiaceae,Gentianales,AM,FRED4,
+Palicourea amplectens,Palicourea,amplectens,Rubiaceae,Gentianales,AM,FRED4,"['Uragoga amplectens', 'Psychotria amplectens']"
+Palicourea corymbifera,Palicourea,corymbifera,Rubiaceae,Gentianales,AM,FRED4,"['Uragoga urbaniana', 'Psychotria corymbifera']"
+Palicourea dichotoma,Palicourea,dichotoma,Rubiaceae,Gentianales,AM,FRED4,['Cephaelis dichotoma']
+Palicourea hoffmannseggiana,Palicourea,hoffmannseggiana,Rubiaceae,Gentianales,AM,FRED4,"['Psychotria hoffmannseggiana', 'Uragoga hoffmannseggiana', 'Uragoga hoffmannseggiana', 'Cephaelis hoffmannseggiana']"
+Palicourea spicata,Palicourea,spicata,Rubiaceae,Gentianales,AM,FRED4,"['Psychotria spiciflora', 'Uragoga spicata']"
+Palicourea stenosepala,Palicourea,stenosepala,Rubiaceae,Gentianales,,,
+Palicourea thyrsiflora,Palicourea,thyrsiflora,Rubiaceae,Gentianales,,,"['Uragoga thyrsiflora', 'Psychotria thyrsiflora']"
+Palicourea tinctoria,Palicourea,tinctoria,Rubiaceae,Gentianales,,,['Uragoga tinctoria']
+Palicourea virens,Palicourea,virens,Rubiaceae,Gentianales,AM,FRED4,"['Uragoga virens', 'Psychotria virens']"
+Panicum capillare,Panicum,capillare,Poaceae,Poales,NMAM,Maherali et. al. 2016,"['Chasea capillaris', 'Leptoloma capillare']"
+Panicum virgatum,Panicum,virgatum,Poaceae,Poales,AM,FRED4,"['Chasea virgata', 'Milium virgatum']"
+Pappobolus microphyllus,Pappobolus,microphyllus,Asteraceae,Asterales,,,"['Leighia microphylla', 'Helianthopsis microphylla', 'Viguiera microphylla', 'Helianthus microphyllus']"
+Parablechnum novae-zelandiae,Parablechnum,novae-zelandiae,Blechnaceae,Polypodiales,AM,FRED4,
+Parablechnum procerum,Parablechnum,procerum,Blechnaceae,Polypodiales,AM,FRED4,
+Parthenocissus quinquefolia,Parthenocissus,quinquefolia,Vitaceae,Vitales,AM,FRED4,"['Quinaria quinquefolia', 'Psedera quinquefolia', 'Cissus quinquefolia', 'Ampelopsis quinquefolia', 'Vitis quinquefolia', 'Hedera quinquefolia']"
+Payena microphylla,Payena,microphylla,Sapotaceae,Ericales,AM,FRED4,['Isonandra microphylla']
+Pectinopitys ferruginea,Pectinopitys,ferruginea,Podocarpaceae,Pinales,AM,FRED4,"['Nageia ferruginea', 'Prumnopitys ferruginea', 'Stachycarpus ferrugineus', 'Stachypitys ferruginea', 'Podocarpus ferrugineus']"
+Pennantia corymbosa,Pennantia,corymbosa,Pennantiaceae,Apiales,AM,FRED4,
+Penstemon bradburyi,Penstemon,bradburyi,Plantaginaceae,Lamiales,,,['Chelone bradburyi']
+Penstemon confertus,Penstemon,confertus,Plantaginaceae,Lamiales,,,
+Penstemon nitidus,Penstemon,nitidus,Plantaginaceae,Lamiales,AM,FungalRoot,
+Penstemon procerus,Penstemon,procerus,Plantaginaceae,Lamiales,AM,FungalRoot,['Penstemon confertus var. procerus']
+Pentaphylax euryoides,Pentaphylax,euryoides,Pentaphylacaceae,Ericales,AM,FRED4,
+Pentaspadon motleyi,Pentaspadon,motleyi,Anacardiaceae,Sapindales,,,
+Persea areolatocostae,Persea,areolatocostae,Lauraceae,Laurales,,,"['Cinnamomum areolatocostae', 'Phoebe areolatocostae']"
+Persea ferruginea,Persea,ferruginea,Lauraceae,Laurales,,,
+Persea weberbaueri,Persea,weberbaueri,Lauraceae,Laurales,,,
+Phalaris arundinacea,Phalaris,arundinacea,Poaceae,Poales,NMAM,FRED4,"['Baldingera arundinacea', 'Calamagrostis colorata', 'Phalaroides arundinacea', 'Phalaridantha arundinacea', 'Typhoides arundinacea', 'Digraphis arundinacea', 'Baldingera colorata']"
+Phellodendron amurense,Phellodendron,amurense,Rutaceae,Sapindales,AM,FRED4,
+Philadelphus incanus,Philadelphus,incanus,Hydrangeaceae,Cornales,AM,FungalRoot,
+Phillyrea angustifolia,Phillyrea,angustifolia,Oleaceae,Lamiales,AM,FRED4,"['Phillyrea media var. angustifolia', 'Olea angustifolia', 'Phillyrea variabilis var. angustifolia', 'Phillyrea vulgaris var. angustifolia', 'Phillyrea mucronata var. linearis']"
+Phillyrea latifolia,Phillyrea,latifolia,Oleaceae,Lamiales,AM,FRED4,"['Olea latifolia', 'Phillyrea angustifolia subsp. latifolia', 'Phillyrea vulgaris var. latifolia', 'Phillyrea variabilis var. latifolia']"
+Phleum pratense,Phleum,pratense,Poaceae,Poales,NMAM,FRED4,"['Stelephuros pratensis', 'Plantinia pratensis', 'Phleum nodosum var. pratense']"
+Phlomis purpurea,Phlomis,purpurea,Lamiaceae,Lamiales,AM,FRED4,
+Phlomoides umbrosa,Phlomoides,umbrosa,Lamiaceae,Lamiales,AM,FRED4,['Phlomis umbrosa']
+Phlox hoodii,Phlox,hoodii,Polemoniaceae,Ericales,AM,FungalRoot,"['Fonna hoodii', 'Armeria hoodii']"
+Phoebe lanceolata,Phoebe,lanceolata,Lauraceae,Laurales,AM,Maherali et. al. 2016,['Ocotea lanceolata']
+Phoebe puwenensis,Phoebe,puwenensis,Lauraceae,Laurales,AM,FungalRoot,
+Phyllocladus hypophyllus,Phyllocladus,hypophyllus,Podocarpaceae,Araucariales,AM,FRED4,['Podocarpus hypophyllus']
+Phyllocladus trichomanoides,Phyllocladus,trichomanoides,Podocarpaceae,Araucariales,AM,FRED4,['Podocarpus trichomanoides']
+Physalis virginiana,Physalis,virginiana,Solanaceae,Solanales,,,
+Picea abies,Picea,abies,Pinaceae,Pinales,EcM,FRED4,"['Pinus abies', 'Abies picea']"
+Picea koraiensis,Picea,koraiensis,Pinaceae,Pinales,EcM,FRED4,['Picea koyamae var. koraiensis']
+Picea meyeri,Picea,meyeri,Pinaceae,Pinales,EcM,FRED4,
+Picea wilsonii,Picea,wilsonii,Pinaceae,Pinales,EcM,FRED4,
+Picramnia latifolia,Picramnia,latifolia,Picramniaceae,Picramniales,,,
+Picrasma longistaminea,Picrasma,longistaminea,Simaroubaceae,Sapindales,,,
+Picris hieracioides,Picris,hieracioides,Asteraceae,Asterales,AM,FRED4,['Crepis hieracioides']
+Pilosella officinarum,Pilosella,officinarum,Asteraceae,Asterales,AM,FRED4,['Hieracium pilosella']
+Pinus armandii,Pinus,armandii,Pinaceae,Pinales,EcM,FRED4,
+Pinus elliottii,Pinus,elliottii,Pinaceae,Pinales,EcM,FRED4,
+Pinus koraiensis,Pinus,koraiensis,Pinaceae,Pinales,EcM,FRED4,"['Apinus koraiensis', 'Strobus koraiensis']"
+Pinus massoniana,Pinus,massoniana,Pinaceae,Pinales,EcM,FRED4,['Pinea massoniana']
+Pinus nigra,Pinus,nigra,Pinaceae,Pinales,EcM,FRED4,"['Pinus nigricans subsp. nigra', 'Pinus laricio var. nigra', 'Pinus laricio subsp. nigra']"
+Pinus pinea,Pinus,pinea,Pinaceae,Pinales,EcM,FRED4,['Apinus pinea']
+Pinus pumila,Pinus,pumila,Pinaceae,Pinales,EcM,FRED4,"['Pinus cembra var. pumila', 'Pinus cembra subsp. pumila']"
+Pinus pungens,Pinus,pungens,Pinaceae,Pinales,EcM,FRED4,
+Pinus resinosa,Pinus,resinosa,Pinaceae,Pinales,EcM,FRED4,
+Pinus strobus,Pinus,strobus,Pinaceae,Pinales,EcM,FRED4,"['Leucopitys strobus', 'Strobus weymouthiana']"
+Pinus sylvestris,Pinus,sylvestris,Pinaceae,Pinales,EcM,FRED4,
+Pinus tabuliformis,Pinus,tabuliformis,Pinaceae,Pinales,EcM,FRED4,['Pinus densiflora var. tabuliformis']
+Pinus virginiana,Pinus,virginiana,Pinaceae,Pinales,EcM,FRED4,
+Piper arboreum,Piper,arboreum,Piperaceae,Piperales,,,
+Pistacia chinensis,Pistacia,chinensis,Anacardiaceae,Sapindales,AM,FRED4,
+Pistacia lentiscus,Pistacia,lentiscus,Anacardiaceae,Sapindales,AM,FRED4,"['Lentiscus vulgaris', 'Terebinthus lentiscus']"
+Pistacia terebinthus,Pistacia,terebinthus,Anacardiaceae,Sapindales,AM,FRED4,['Terebinthus vulgaris']
+Pittosporum eugenioides,Pittosporum,eugenioides,Pittosporaceae,Apiales,AM,FRED4,
+Pittosporum tenuifolium,Pittosporum,tenuifolium,Pittosporaceae,Apiales,AM,FRED4,
+Plagianthus regius,Plagianthus,regius,Malvaceae,Malvales,AM,FRED4,"['Betula bella', 'Philippodendrum regium']"
+Planchonella grandifolia,Planchonella,grandifolia,Sapotaceae,Ericales,,,"['Lucuma grandifolia', 'Sideroxylon grandifolium', 'Pouteria grandifolia']"
+Plantago lanceolata,Plantago,lanceolata,Plantaginaceae,Lamiales,AM,FRED4,"['Lagopus lanceolatus', 'Arnoglossum lanceolatum']"
+Plantago patagonica,Plantago,patagonica,Plantaginaceae,Lamiales,,,
+Platanus acerifolia,Platanus,acerifolia,Platanaceae,Proteales,AM,FungalRoot,
+Platanus occidentalis,Platanus,occidentalis,Platanaceae,Proteales,AM,FRED4,"['Platanus vulgaris var. angulosa', 'Platanus vulgaris proles occidentalis', 'Platanus orientalis var. occidentalis']"
+Platycladus orientalis,Platycladus,orientalis,Cupressaceae,Cupressales,AM,FRED4,"['Thuja orientalis', 'Biota orientalis']"
+Platypodium elegans,Platypodium,elegans,Fabaceae,Fabales,AM,FRED4,['Callisemaea elegans']
+Pleioblastus amarus,Pleioblastus,amarus,Poaceae,Poales,,,['Arundinaria amara']
+Pleroma ochypetalum,Pleroma,ochypetalum,Melastomataceae,Myrtales,,,"['Lasiandra ochypetala', 'Tibouchina ochypetala', 'Rhexia ochypetala']"
+Poa cusickii,Poa,cusickii,Poaceae,Poales,AM,FungalRoot,
+Poa nemoralis,Poa,nemoralis,Poaceae,Poales,AM,FRED4,"['Poa serotina var. nemoralis', 'Poa angustifolia var. nemoralis', 'Paneion nemorale']"
+Poa pratensis,Poa,pratensis,Poaceae,Poales,AM,FRED4,"['Poa angustifolia var. pratensis', 'Poa angustifolia subsp. pratensis', 'Paneion pratense']"
+Podocarpus gibbsii,Podocarpus,gibbsii,Podocarpaceae,Araucariales,AM,FRED4,
+Podocarpus laetus,Podocarpus,laetus,Podocarpaceae,Araucariales,AM,FRED4,['Nageia laeta']
+Podocarpus neriifolius,Podocarpus,neriifolius,Podocarpaceae,Araucariales,AM,FRED4,"['Nageia neriifolia', 'Margbensonia neriifolia']"
+Podocarpus oleifolius,Podocarpus,oleifolius,Podocarpaceae,Araucariales,,,['Nageia oleifolia']
+Podocarpus totara,Podocarpus,totara,Podocarpaceae,Araucariales,AM,FRED4,['Nageia totara']
+Podophyllum peltatum,Podophyllum,peltatum,Berberidaceae,Ranunculales,AM,Maherali et. al. 2016,
+Polyspora axillaris,Polyspora,axillaris,Theaceae,Ericales,AM,FRED4,"['Camellia axillaris', 'Gordonia axillaris', 'Lasianthus axillaris']"
+Polystichum chilense,Polystichum,chilense,Dryopteridaceae,Polypodiales,AM,FRED4,
+Pometia pinnata,Pometia,pinnata,Sapindaceae,Sapindales,NMAM,Maherali et. al. 2016,"['Aporetica pinnata', 'Dabanus pinnatus', 'Nephelium pinnatum', 'Euphoria pinnata']"
+Populus alba,Populus,alba,Salicaceae,Malpighiales,EcM,FRED4,['Leuce alba']
+Populus cathayana,Populus,cathayana,Salicaceae,Malpighiales,EcMAM,FRED4,
+Populus deltoides,Populus,deltoides,Salicaceae,Malpighiales,AM,FRED4,
+Populus grandidentata,Populus,grandidentata,Salicaceae,Malpighiales,EcMAM,FRED4,['Populus tremula subsp. grandidentata']
+Populus suaveolens,Populus,suaveolens,Salicaceae,Malpighiales,EcMAM,FRED4,['Populus balsamifera var. suaveolens']
+Populus tremula,Populus,tremula,Salicaceae,Malpighiales,EcM,FRED4,['Tremula vulgaris']
+Populus tremuloides,Populus,tremuloides,Salicaceae,Malpighiales,AM,FRED4,['Populus tremula subsp. tremuloides']
+Populus trichocarpa,Populus,trichocarpa,Salicaceae,Malpighiales,EcM,Maherali et. al. 2016,
+Potentilla acaulis,Potentilla,acaulis,Rosaceae,Rosales,AM,FRED4,['Potentilla verna subsp. acaulis']
+Potentilla indica,Potentilla,indica,Rosaceae,Rosales,AM,FRED4,"['Fragaria indica', 'Duchesnea indica']"
+Potentilla pusilla,Potentilla,pusilla,Rosaceae,Rosales,AM,FRED4,"['Potentilla verna var. pusilla', 'Potentilla verna f. pusilla', 'Potentilla tabernaemontani subvar. pusilla']"
+Potentilla tenacetifolia,Potentilla,tenacetifolia,Rosaceae,Rosales,AM,FRED4,
+Pourouma cecropiifolia,Pourouma,cecropiifolia,Urticaceae,Rosales,,,
+Pouteria austin-smithii,Pouteria,austin-smithii,Sapotaceae,Ericales,,,['Lucuma austin-smithii']
+Pouteria caimito,Pouteria,caimito,Sapotaceae,Ericales,AM,FRED4,"['Guapeba caimito', 'Labatia caimito', 'Lucuma caimito', 'Achras caimito']"
+Pouteria cuspidata,Pouteria,cuspidata,Sapotaceae,Ericales,AM,FRED4,['Sideroxylon cuspidatum']
+Prasoxylon excelsum,Prasoxylon,excelsum,Meliaceae,Sapindales,AM,FRED4,"['Macrochiton excelsum', 'Hartighsea excelsa', 'Dysoxylum excelsum', 'Trichilia excelsa']"
+Prionostemma aspera,Prionostemma,aspera,Celastraceae,Celastrales,AM,FRED4,['Hippocratea aspera']
+Protium altsonii,Protium,altsonii,Burseraceae,Sapindales,AM,FRED4,
+Protium amazonicum,Protium,amazonicum,Burseraceae,Sapindales,AM,FRED4,['Paraprotium amazonicum']
+Protium apiculatum,Protium,apiculatum,Burseraceae,Sapindales,AM,FRED4,
+Protium aracouchini,Protium,aracouchini,Burseraceae,Sapindales,AM,FRED4,"['Bursera eracouchii', 'Bursera aracouchini', 'Icica aracouchini']"
+Protium calanense,Protium,calanense,Burseraceae,Sapindales,AM,FRED4,
+Protium calendulinum,Protium,calendulinum,Burseraceae,Sapindales,AM,FRED4,
+Protium crassipetalum,Protium,crassipetalum,Burseraceae,Sapindales,AM,FRED4,
+Protium decandrum,Protium,decandrum,Burseraceae,Sapindales,AM,FRED4,"['Elemifera decandra', 'Bursera decandra', 'Icica decandra', 'Amyris decandra', 'Elaphrium decandrum']"
+Protium divaricatum,Protium,divaricatum,Burseraceae,Sapindales,AM,FRED4,
+Protium elegans,Protium,elegans,Burseraceae,Sapindales,AM,FRED4,['Tingulonga elegans']
+Protium ferrugineum,Protium,ferrugineum,Burseraceae,Sapindales,AM,FRED4,"['Icicopsis ferruginea', 'Tingulonga ferruginea', 'Paraprotium ferrugineum']"
+Protium gallosum,Protium,gallosum,Burseraceae,Sapindales,AM,FRED4,
+Protium giganteum,Protium,giganteum,Burseraceae,Sapindales,AM,FungalRoot,['Tingulonga gigantea']
+Protium grandifolium,Protium,grandifolium,Burseraceae,Sapindales,AM,FRED4,['Tingulonga grandifolia']
+Protium hebetatum,Protium,hebetatum,Burseraceae,Sapindales,AM,FRED4,
+Protium heptaphyllum,Protium,heptaphyllum,Burseraceae,Sapindales,AM,FRED4,"['Tingulonga heptaphylla', 'Icica heptaphylla', 'Elaphrium heptaphyllum']"
+Protium laxiflorum,Protium,laxiflorum,Burseraceae,Sapindales,AM,FRED4,['Tingulonga laxiflora']
+Protium occultum,Protium,occultum,Burseraceae,Sapindales,AM,FRED4,
+Protium opacum,Protium,opacum,Burseraceae,Sapindales,AM,FRED4,
+Protium paniculatum,Protium,paniculatum,Burseraceae,Sapindales,AM,FRED4,['Tingulonga paniculata']
+Protium pilosissimum,Protium,pilosissimum,Burseraceae,Sapindales,AM,FRED4,['Tingulonga pilosissima']
+Protium pilosum,Protium,pilosum,Burseraceae,Sapindales,AM,FRED4,['Tetragastris pilosa']
+Protium sagotianum,Protium,sagotianum,Burseraceae,Sapindales,AM,FungalRoot,
+Protium spruceanum,Protium,spruceanum,Burseraceae,Sapindales,AM,FRED4,"['Tingulonga spruceana', 'Icica spruceana']"
+Protium strumosum,Protium,strumosum,Burseraceae,Sapindales,AM,FRED4,
+Protium subserratum,Protium,subserratum,Burseraceae,Sapindales,AM,FRED4,"['Tingulonga subserrata', 'Icicopsis subserrata']"
+Protium tenuifolium,Protium,tenuifolium,Burseraceae,Sapindales,AM,FRED4,"['Tingulonga tenuifolia', 'Icicopsis tenuifolia']"
+Protium trifoliolatum,Protium,trifoliolatum,Burseraceae,Sapindales,AM,FRED4,['Tingulonga trifoliolata']
+Protium unifoliolatum,Protium,unifoliolatum,Burseraceae,Sapindales,AM,FRED4,['Tetragastris unifoliolata']
+Protium urophyllidium,Protium,urophyllidium,Burseraceae,Sapindales,AM,FRED4,
+Prumnopitys montana,Prumnopitys,montana,Podocarpaceae,Araucariales,,,"['Torreya montana', 'Van-tieghemia montana', 'Podocarpus montanus', 'Botryopitys montana', 'Nageia montana', 'Taxus montana']"
+Prumnopitys taxifolia,Prumnopitys,taxifolia,Podocarpaceae,Araucariales,AM,FRED4,['Dacrydium taxifolium']
+Prunus armeniaca,Prunus,armeniaca,Rosaceae,Rosales,AM,FRED4,"['Prunus armeniaca subsp. vulgaris', 'Amygdalus armeniaca', 'Armeniaca vulgaris']"
+Prunus avium,Prunus,avium,Rosaceae,Rosales,NMAM,FRED4,"['Cerasus avium var. juliana', 'Druparia avium', 'Cerasus avium', 'Prunus cerasus subsp. avium', 'Prunus cerasus var. avium']"
+Prunus herthae,Prunus,herthae,Rosaceae,Rosales,,,
+Prunus opaca,Prunus,opaca,Rosaceae,Rosales,,,"['Cerasus opaca', 'Lauro-cerasus opaca']"
+Prunus padus,Prunus,padus,Rosaceae,Rosales,EcMAM,FRED4,"['Druparia padus', 'Cerasus padus', 'Padus avium']"
+Prunus sargentii,Prunus,sargentii,Rosaceae,Rosales,AM,FRED4,['Cerasus sargentii']
+Prunus serotina,Prunus,serotina,Rosaceae,Rosales,AM,FRED4,"['Padus serotina', 'Cerasus serotina']"
+Pseudodictamnus hirsutus,Pseudodictamnus,hirsutus,Lamiaceae,Lamiales,,,['Marrubium hirsutum']
+Pseudodiphasium volubile,Pseudodiphasium,volubile,Lycopodiaceae,Lycopodiales,AM,FRED4,
+Pseudolmedia laevigata,Pseudolmedia,laevigata,Moraceae,Rosales,AM,FRED4,
+Pseudolmedia laevis,Pseudolmedia,laevis,Moraceae,Rosales,AM,FRED4,['Olmedia laevis']
+Pseudolmedia rigida,Pseudolmedia,rigida,Moraceae,Rosales,,,['Olmedia rigida']
+Pseudopanax crassifolius,Pseudopanax,crassifolius,Araliaceae,Apiales,AM,FRED4,"['Hedera crassifolia', 'Aralia crassifolia', 'Panax crassifolius']"
+Pseudotsuga menziesii,Pseudotsuga,menziesii,Pinaceae,Pinales,EcM,FRED4,['Abies menziesii']
+Pseudowintera colorata,Pseudowintera,colorata,Winteraceae,Canellales,AM,FRED4,"['Drimys axillaris var. colorata', 'Wintera colorata', 'Drimys colorata']"
+Pseuduvaria trimera,Pseuduvaria,trimera,Annonaceae,Magnoliales,NM,FungalRoot,['Mitrephora trimera']
+Psychotria asiatica,Psychotria,asiatica,Rubiaceae,Gentianales,AM,FRED4,['Psychotrophum asiaticum']
+Psychotria rhombibractea,Psychotria,rhombibractea,Rubiaceae,Gentianales,AM,FRED4,
+Pteridium aquilinum,Pteridium,aquilinum,Dennstaedtiaceae,Polypodiales,AM,FRED4,"['Eupteris aquilina', 'Filix aquilina', 'Cincinalis aquilina', 'Paesia aquilina', 'Asplenium aquilinum', 'Filix-foemina aquilina', 'Pteris aquilina', 'Ornithopteris aquilina', 'Allosorus aquilinus']"
+Pterophylla faxinea,Pterophylla,faxinea,Cunoniaceae,Oxalidales,AM,FRED4,
+Pterophylla racemosa,Pterophylla,racemosa,Cunoniaceae,Oxalidales,AM,FRED4,"['Weinmannia racemosa', 'Windmannia racemosa', 'Leiospermum racemosum']"
+Pterospermum acerifolium,Pterospermum,acerifolium,Malvaceae,Malvales,AM,FRED4,"['Pterospermadendron acerifolium', 'Dombeya acerifolia', 'Cavanilla acerifolia', 'Pentapetes acerifolia']"
+Puccinellia rupestris,Puccinellia,rupestris,Poaceae,Poales,,,"['Poa rupestris', 'Pseudosclerochloa rupestris', 'Sclerochloa rupestris']"
+Pycnanthemum virginianum,Pycnanthemum,virginianum,Lamiaceae,Lamiales,AM,Maherali et. al. 2016,"['Brachystemum virginicum', 'Thymus virginicus', 'Satureja virginiana', 'Koellia virginiana', 'Koellia virginica']"
+Pyrus betulifolia,Pyrus,betulifolia,Rosaceae,Rosales,AM,FRED4,
+Pyrus bourgaeana,Pyrus,bourgaeana,Rosaceae,Rosales,AM,FRED4,"['Pyrus communis subsp. bourgaeana', 'Pyrus communis var. bourgaeana', 'Pyrus communis proles bourgaeana']"
+Quercus alba,Quercus,alba,Fagaceae,Fagales,EcM,FRED4,
+Quercus aliena,Quercus,aliena,Fagaceae,Fagales,EcM,FRED4,
+Quercus asymmetrica,Quercus,asymmetrica,Fagaceae,Fagales,EcM,FRED4,
+Quercus bicolor,Quercus,bicolor,Fagaceae,Fagales,EcM,FungalRoot,"['Quercus discolor var. bicolor', 'Quercus prinus var. bicolor']"
+Quercus canariensis,Quercus,canariensis,Fagaceae,Fagales,,,
+Quercus coccifera,Quercus,coccifera,Fagaceae,Fagales,EcM,FRED4,
+Quercus faginea,Quercus,faginea,Fagaceae,Fagales,EcM,FRED4,['Quercus lusitanica subsp. faginea']
+Quercus glauca,Quercus,glauca,Fagaceae,Fagales,EcMAM,FungalRoot,"['Perytis glauca', 'Cyclobalanopsis glauca']"
+Quercus ilex,Quercus,ilex,Fagaceae,Fagales,EcM,FRED4,
+Quercus lowii,Quercus,lowii,Fagaceae,Fagales,EcM,FRED4,['Cyclobalanopsis lowii']
+Quercus mongolica,Quercus,mongolica,Fagaceae,Fagales,EcM,FRED4,['Quercus sessiliflora var. mongolica']
+Quercus multinervis,Quercus,multinervis,Fagaceae,Fagales,EcM,FRED4,
+Quercus oxyodon,Quercus,oxyodon,Fagaceae,Fagales,EcM,FRED4,"['Cyclobalanopsis oxyodon', 'Cyclobalanopsis lineata var. oxyodon', 'Quercus lineata var. oxyodon']"
+Quercus palustris,Quercus,palustris,Fagaceae,Fagales,EcM,FRED4,['Quercus rubra var. palustris']
+Quercus robur,Quercus,robur,Fagaceae,Fagales,EcM,FRED4,
+Quercus rubra,Quercus,rubra,Fagaceae,Fagales,EcM,FRED4,['Erythrobalanus rubra']
+Quercus serrata,Quercus,serrata,Fagaceae,Fagales,EcM,FRED4,
+Quercus suber,Quercus,suber,Fagaceae,Fagales,EcM,Maherali et. al. 2016,['Quercus suberosa']
+Quercus variabilis,Quercus,variabilis,Fagaceae,Fagales,EcM,FRED4,['Pasania variabilis']
+Quercus wutaishanica,Quercus,wutaishanica,Fagaceae,Fagales,EcM,FRED4,
+Quintinia serrata,Quintinia,serrata,Paracryphiaceae,Paracryphiales,AM,FRED4,
+Ratibida pinnata,Ratibida,pinnata,Asteraceae,Asterales,AM,FungalRoot,"['Lepachys pinnata', 'Rudbeckia pinnata', 'Helianthus pinnatus', 'Obeliscaria pinnata']"
+Raukaua simplex,Raukaua,simplex,Araliaceae,Apiales,AM,FRED4,"['Neopanax simplex', 'Pseudopanax simplex', 'Nothopanax simplex', 'Panax simplex']"
+Rhamnus alaternus,Rhamnus,alaternus,Rhamnaceae,Rosales,,,
+Rhamnus davurica,Rhamnus,davurica,Rhamnaceae,Rosales,NMAM,FRED4,['Rhamnus cathartica var. davurica']
+Rhamnus lycioides,Rhamnus,lycioides,Rhamnaceae,Rosales,AM,FRED4,"['Rhamnus oleoides var. lycioides', 'Rhamnus oleoides subsp. lycioides']"
+Rhaphiolepis indica,Rhaphiolepis,indica,Rosaceae,Rosales,AM,FRED4,"['Mespilus indica', 'Pyrus rhaphiolepis', 'Crataegus indica']"
+Rhododendron hypoglaucum,Rhododendron,hypoglaucum,Ericaceae,Ericales,ErM,FRED4,"['Rhododendron argyrophyllum subsp. hypoglaucum', 'Azalea hypoglauca']"
+Rhododendron ponticum,Rhododendron,ponticum,Ericaceae,Ericales,ErM,FungalRoot,['Hymenanthes pontica']
+Rhodoleia championii,Rhodoleia,championii,Hamamelidaceae,Saxifragales,AM,FRED4,
+Rhodostemonodaphne crenaticupula,Rhodostemonodaphne,crenaticupula,Lauraceae,Laurales,AM,FRED4,
+Rhodostemonodaphne paniculata,Rhodostemonodaphne,paniculata,Lauraceae,Laurales,AM,FRED4,
+Rhodostemonodaphne parvifolia,Rhodostemonodaphne,parvifolia,Lauraceae,Laurales,AM,FRED4,
+Rhopalostylis sapida,Rhopalostylis,sapida,Arecaceae,Arecales,AM,FRED4,
+Rhus typhina,Rhus,typhina,Anacardiaceae,Sapindales,AM,FRED4,"['Toxicodendron typhinum', 'Rhus hirta var. typhina', 'Rhus hirta f. typhina']"
+Richetia multiflora,Richetia,multiflora,Dipterocarpaceae,Malvales,,,"['Doona multiflora', 'Balanocarpus multiflorus', 'Shorea multiflora']"
+Rosa acicularis,Rosa,acicularis,Rosaceae,Rosales,NMAM,FRED4,
+Rosa arkansana,Rosa,arkansana,Rosaceae,Rosales,,,"['Rosa blanda var. arkansana', 'Rosa virginiana var. arkansana']"
+Rosa canina,Rosa,canina,Rosaceae,Rosales,AM,FRED4,['Crepinia canina']
+Rosa xanthina,Rosa,xanthina,Rosaceae,Rosales,AM,FRED4,
+Roucheria columbiana,Roucheria,columbiana,Linaceae,Malpighiales,,,
+Ruagea glabra,Ruagea,glabra,Meliaceae,Sapindales,,,['Guarea trianae']
+Rubia peregrina,Rubia,peregrina,Rubiaceae,Gentianales,EcMAM,FungalRoot,['Galium peregrinum']
+Rubroshorea acuminata,Rubroshorea,acuminata,Dipterocarpaceae,Malvales,,,['Shorea acuminata']
+Rubroshorea leprosula,Rubroshorea,leprosula,Dipterocarpaceae,Malvales,EcM,Maherali et. al. 2016,['Shorea leprosula']
+Rubus allegheniensis,Rubus,allegheniensis,Rosaceae,Rosales,AM,FRED4,['Rubus villosus var. montanus']
+Rubus crataegifolius,Rubus,crataegifolius,Rosaceae,Rosales,AM,FRED4,['Rubus corchorifolius var. crataegifolius']
+Rubus idaeus,Rubus,idaeus,Rosaceae,Rosales,NMAM,FRED4,['Batidaea idaea']
+Rubus irritans,Rubus,irritans,Rosaceae,Rosales,AM,FRED4,
+Rubus phoenicolasius,Rubus,phoenicolasius,Rosaceae,Rosales,AM,FRED4,
+Rubus rosifolius,Rubus,rosifolius,Rosaceae,Rosales,AM,FRED4,
+Rubus ulmifolius,Rubus,ulmifolius,Rosaceae,Rosales,AM,FRED4,"['Rubus sanctus ulmifolius', 'Rubus discolor subsp. ulmifolius', 'Rubus fruticosus var. ulmifolius']"
+Rudgea cornifolia,Rudgea,cornifolia,Rubiaceae,Gentianales,AM,FRED4,"['Uragoga cornifolia', 'Psychotria cornifolia']"
+Rudgea lanceifolia,Rudgea,lanceifolia,Rubiaceae,Gentianales,AM,FRED4,['Uragoga lanceifolia']
+Rumex acetosella,Rumex,acetosella,Polygonaceae,Caryophyllales,NMAM,FRED4,"['Acetosa acetosella', 'Lapathum acetosella', 'Pauladolfia acetosella']"
+Salix abscondita,Salix,abscondita,Salicaceae,Malpighiales,,,
+Salix atrocinerea,Salix,atrocinerea,Salicaceae,Malpighiales,EcM,FRED4,"['Salix cinerea proles atrocinerea', 'Salix cinerea var. atrocinerea', 'Salix cinerea subsp. atrocinerea']"
+Salix caprea,Salix,caprea,Salicaceae,Malpighiales,EcMAM,FRED4,"['Nectopix caprea', 'Capraea vulgaris']"
+Salix viminalis,Salix,viminalis,Salicaceae,Malpighiales,EcMAM,FRED4,['Diplima viminalis']
+Salvia chinensis,Salvia,chinensis,Lamiaceae,Lamiales,AM,FRED4,['Salvia japonica var. chinensis']
+Salvia rosmarinus,Salvia,rosmarinus,Lamiaceae,Lamiales,AM,FRED4,['Rosmarinus officinalis']
+Sambucus williamsii,Sambucus,williamsii,Viburnaceae,Dipsacales,AM,FRED4,
+Sanguisorba minor,Sanguisorba,minor,Rosaceae,Rosales,AM,FRED4,"['Poterium minus', 'Pimpinella sanguisorba', 'Blitum sanguisorba', 'Poterium sanguisorba']"
+Sanguisorba officinalis,Sanguisorba,officinalis,Rosaceae,Rosales,NMAM,FRED4,"['Pimpinella officinalis', 'Poterium officinale']"
+Sanicula orthacantha,Sanicula,orthacantha,Apiaceae,Apiales,AM,FRED4,
+Sapium stylare,Sapium,stylare,Euphorbiaceae,Malpighiales,,,['Excoecaria stylaris']
+Saprosma ternatum,Saprosma,ternatum,Rubiaceae,Gentianales,AM,FRED4,
+Sarcandra glabra,Sarcandra,glabra,Chloranthaceae,Chloranthales,NMAM,FungalRoot,"['Ardisia glabra', 'Bladhia glabra', 'Chloranthus glaber']"
+Sassafras albidum,Sassafras,albidum,Lauraceae,Laurales,AM,FRED4,"['Tetranthera albida', 'Sassafras officinale var. albidum', 'Sassafras variifolium var. albidum', 'Laurus albida']"
+Saurauia herthae,Saurauia,herthae,Actinidiaceae,Ericales,,,
+Saussurea amurensis,Saussurea,amurensis,Asteraceae,Asterales,AM,FRED4,['Theodorea amurensis']
+Saussurea mongolica,Saussurea,mongolica,Asteraceae,Asterales,AM,FRED4,['Saussurea ussuriensis var. mongolica']
+Saussurea nivea,Saussurea,nivea,Asteraceae,Asterales,AM,FRED4,
+Schefflera digita,Schefflera,digita,Araliaceae,Apiales,AM,FRED4,
+Schima superba,Schima,superba,Theaceae,Ericales,AM,FRED4,['Schima wallichii var. superba']
+Schima wallichii,Schima,wallichii,Theaceae,Ericales,AM,FRED4,['Gordonia wallichii']
+Schizachyrium scoparium,Schizachyrium,scoparium,Poaceae,Poales,AM,Maherali et. al. 2016,"['Pollinia scoparia', 'Sorghum scoparium', 'Andropogon scoparius']"
+Schoepfia jasminodora,Schoepfia,jasminodora,Schoepfiaceae,Santalales,NM,FRED4,['Schoepfiopsis jasminodora']
+Sciadopitys verticillata,Sciadopitys,verticillata,Sciadopityaceae,Cupressales,AM,FRED4,"['Taxus verticillata', 'Pinus verticillata']"
+Sciodaphyllum acuminatum,Sciodaphyllum,acuminatum,Araliaceae,Apiales,,,"['Brassaia acuminata', 'Schefflera acuminata', 'Actinophyllum acuminatum']"
+Scleronema micranthum,Scleronema,micranthum,Malvaceae,Malvales,AM,FRED4,['Catostemma micranthum']
+Semecarpus reticulata,Semecarpus,reticulata,Anacardiaceae,Sapindales,,,
+Sequoiadendron giganteum,Sequoiadendron,giganteum,Cupressaceae,Cupressales,AM,FRED4,"['Americus gigantea', 'Wellingtonia gigantea', 'Gigantabies wellingtoniana', 'Washingtonia gigantea', 'Taxodium giganteum', 'Sequoia wellingtonia', 'Steinhauera gigantea']"
+Sextonia rubra,Sextonia,rubra,Lauraceae,Laurales,AM,FungalRoot,"['Nectandra rubra', 'Ocotea rubra']"
+Sibbaldianthe bifurca,Sibbaldianthe,bifurca,Rosaceae,Rosales,AM,FRED4,"['Fragaria bifurca', 'Schistophyllidium bifurcum', 'Potentilla bifurca']"
+Sideritis pusilla,Sideritis,pusilla,Lamiaceae,Lamiales,,,['Sideritis scordioides var. pusilla']
+Simira rubescens,Simira,rubescens,Rubiaceae,Gentianales,AM,FRED4,['Sprucea rubescens']
+Siparuna aspera,Siparuna,aspera,Siparunaceae,Laurales,,,['Citrosma aspera']
+Siparuna muricata,Siparuna,muricata,Siparunaceae,Laurales,,,['Citrosma muricata']
+Sloanea grandiflora,Sloanea,grandiflora,Elaeocarpaceae,Oxalidales,,,
+Sloanea rufa,Sloanea,rufa,Elaeocarpaceae,Oxalidales,,,
+Smilax aspera,Smilax,aspera,Smilacaceae,Liliales,AM,FRED4,
+Smilax trinervula,Smilax,trinervula,Smilacaceae,Liliales,AM,FRED4,"['Smilax china var. trinervula', 'Smilax biflora var. trinervula']"
+Solidago decurrens,Solidago,decurrens,Asteraceae,Asterales,AM,FRED4,
+Solidago missouriensis,Solidago,missouriensis,Asteraceae,Asterales,AM,FungalRoot,['Aster missouriensis']
+Solidago nemoralis,Solidago,nemoralis,Asteraceae,Asterales,AM,Maherali et. al. 2016,
+Solidago ptarmicoides,Solidago,ptarmicoides,Asteraceae,Asterales,,,"['Doellingeria ptarmicoides', 'Aster albus', 'Aster ptarmicoides', 'Chrysopsis alba', 'Diplopappus albus', 'Eucephalus albus', 'Heleastrum album', 'Inula alba', 'Oligoneuron album', 'Solidago asteroides', 'Unamia alba', 'Unamia ptarmicoides']"
+Solidago rigida,Solidago,rigida,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Leioligo rigida']
+Solidago speciosa,Solidago,speciosa,Asteraceae,Asterales,AM,FungalRoot,"['Aster speciosus', 'Leioligo speciosa']"
+Sophora microphylla,Sophora,microphylla,Fabaceae,Fabales,AM,FRED4,"['Edwardsia grandiflora var. microphylla', 'Edwardsia microphylla', 'Sophora tetraptera var. microphylla']"
+Sorbus aucuparia,Sorbus,aucuparia,Rosaceae,Rosales,AM,FRED4,"['Pyrus aucuparia', 'Pyrenia aucuparia', 'Mespilus aucuparia', 'Crataegus aucuparia', 'Aucuparia silvestris']"
+Sorbus discolor,Sorbus,discolor,Rosaceae,Rosales,,,['Pyrus discolor']
+Sorghastrum nutans,Sorghastrum,nutans,Poaceae,Poales,AM,Maherali et. al. 2016,"['Chalcoelytrum nutans', 'Poranthera nutans', 'Rhaphis nutans', 'Holcus nutans', 'Digitaria nutans', 'Trichachne nutans', 'Andropogon nutans', 'Sorghum nutans']"
+Sorocea guilleminiana,Sorocea,guilleminiana,Moraceae,Rosales,AM,FRED4,
+Sorocea muriculata,Sorocea,muriculata,Moraceae,Rosales,AM,FRED4,
+Sorocea pubivena,Sorocea,pubivena,Moraceae,Rosales,AM,FRED4,
+Sphaeralcea coccinea,Sphaeralcea,coccinea,Malvaceae,Malvales,AM,FungalRoot,"['Malvastrum coccineum', 'Malveopsis coccinea', 'Malva coccinea', 'Sida coccinea']"
+Sphaeropteris medullaris,Sphaeropteris,medullaris,Cyatheaceae,Cyatheales,AM,FRED4,"['Polypodium medullare', 'Cyathea medullaris']"
+Spiraea dahurica,Spiraea,dahurica,Rosaceae,Rosales,AM,FRED4,"['Spiraea media subsp. dahurica', 'Spiraea alpina var. dahurica']"
+Spiraea ouensanensis,Spiraea,ouensanensis,Rosaceae,Rosales,AM,FRED4,
+Sporobolus heterolepis,Sporobolus,heterolepis,Poaceae,Poales,AM,Maherali et. al. 2016,"['Agrostis heterolepis', 'Vilfa heterolepis']"
+Sporobolus rigidus,Sporobolus,rigidus,Poaceae,Poales,,,['Vilfa rigida']
+Stachyarrhena acuminata,Stachyarrhena,acuminata,Rubiaceae,Gentianales,AM,FRED4,
+Stauracanthus genistoides,Stauracanthus,genistoides,Fabaceae,Fabales,,,['Ulex genistoides']
+Sterculia lanceolata,Sterculia,lanceolata,Malvaceae,Malvales,AM,FRED4,
+Sterculia monosperma,Sterculia,monosperma,Malvaceae,Malvales,AM,FRED4,['Clompanus monosperma']
+Sticherus cunninghamii,Sticherus,cunninghamii,Gleicheniaceae,Gleicheniales,AM,FRED4,"['Gleichenia cunninghamii', 'Mertensia cunninghamii']"
+Stipa krylovii,Stipa,krylovii,Poaceae,Poales,AM,FRED4,"['Stipa sareptana subsp. krylovii', 'Stipa sareptana var. krylovii']"
+Stipa pennata,Stipa,pennata,Poaceae,Poales,AM,FRED4,
+Strobilanthes dimorphotricha,Strobilanthes,dimorphotricha,Acanthaceae,Lamiales,AM,FRED4,['Goldfussia dimorphotricha']
+Styphnolobium japonicum,Styphnolobium,japonicum,Fabaceae,Fabales,AM,FRED4,['Sophora japonica']
+Styrax suberifolius,Styrax,suberifolius,Styracaceae,Ericales,AM,FRED4,
+Symphoricarpos occidentalis,Symphoricarpos,occidentalis,Caprifoliaceae,Dipsacales,,,['Symphoria occidentalis']
+Symphyotrichum ciliolatum,Symphyotrichum,ciliolatum,Asteraceae,Asterales,,,"['Aster ciliolatus', 'Aster lindleyanus var. ciliolatus']"
+Symphyotrichum ericoides,Symphyotrichum,ericoides,Asteraceae,Asterales,AM,Maherali et. al. 2016,"['Aster ericoides', 'Lasallea ericoides', 'Virgulus ericoides']"
+Symphyotrichum falcatum,Symphyotrichum,falcatum,Asteraceae,Asterales,AM,FRED4,"['Aster falcatus', 'Virgulus falcatus', 'Lasallea falcata']"
+Symphyotrichum laeve,Symphyotrichum,laeve,Asteraceae,Asterales,AM,FungalRoot,['Aster laevis']
+Symphyotrichum novae-angliae,Symphyotrichum,novae-angliae,Asteraceae,Asterales,AM,FungalRoot,"['Aster spurius var. novae-angliae', 'Lasallea novae-angliae', 'Virgulus novae-angliae', 'Aster novae-angliae']"
+Symphyotrichum oolentangiense,Symphyotrichum,oolentangiense,Asteraceae,Asterales,,,['Aster oolentangiensis']
+Symphyotrichum puniceum,Symphyotrichum,puniceum,Asteraceae,Asterales,AM,FungalRoot,['Aster puniceus']
+Symplocos cochinchinensis,Symplocos,cochinchinensis,Symplocaceae,Ericales,AM,FungalRoot,['Dicalix cochinchinensis']
+Syringa reticulata,Syringa,reticulata,Oleaceae,Lamiales,EcMAM,FRED4,"['Ligustrum reticulatum', 'Ligustrina reticulata']"
+Syzygium acuminatissimum,Syzygium,acuminatissimum,Myrtaceae,Myrtales,AM,FRED4,"['Acmena acuminatissima', 'Myrtus acuminatissima', 'Jambosa acuminatissima']"
+Syzygium borbonicum,Syzygium,borbonicum,Myrtaceae,Myrtales,AM,FRED4,['Calyptranthes paniculata']
+Syzygium castaneum,Syzygium,castaneum,Myrtaceae,Myrtales,AM,FRED4,['Eugenia castanea']
+Syzygium globiflorum,Syzygium,globiflorum,Myrtaceae,Myrtales,AM,FRED4,['Eugenia globiflora']
+Syzygium hancei,Syzygium,hancei,Myrtaceae,Myrtales,AM,FRED4,['Eugenia minutiflora']
+Syzygium jambos,Syzygium,jambos,Myrtaceae,Myrtales,EcM,FRED4,"['Plinia jambos', 'Jambosa jambos', 'Myrtus jambos', 'Eugenia jambos']"
+Syzygium kunstleri,Syzygium,kunstleri,Myrtaceae,Myrtales,AM,FRED4,['Eugenia kunstleri']
+Syzygium levinei,Syzygium,levinei,Myrtaceae,Myrtales,AM,FRED4,['Eugenia levinei']
+Syzygium maire,Syzygium,maire,Myrtaceae,Myrtales,AM,FRED4,['Eugenia maire']
+Syzygium napiforme,Syzygium,napiforme,Myrtaceae,Myrtales,AM,FRED4,['Eugenia napiformis']
+Syzygium pachysepalum,Syzygium,pachysepalum,Myrtaceae,Myrtales,AM,FRED4,
+Syzygium subdecussatum,Syzygium,subdecussatum,Myrtaceae,Myrtales,AM,FRED4,['Eugenia subdecussata']
+Tanaecium pyramidatum,Tanaecium,pyramidatum,Bignoniaceae,Lamiales,AM,FRED4,"['Haplolophium pyramidatum', 'Paragonia pyramidata', 'Tabebuia pyramidata', 'Bignonia pyramidata']"
+Tapirira guianensis,Tapirira,guianensis,Anacardiaceae,Sapindales,AM,FRED4,"['Joncquetia guianensis', 'Bursera bahiensis']"
+Taraxacum campylodes,Taraxacum,campylodes,Asteraceae,Asterales,AM,FRED4,
+Taxodium distichum,Taxodium,distichum,Cupressaceae,Cupressales,AM,FRED4,"['Schubertia disticha', 'Cuprespinnata disticha', 'Cupressus disticha']"
+Taxus chinensis,Taxus,chinensis,Taxaceae,Cupressales,AM,FRED4,"['Taxus wallichiana var. chinensis', 'Taxus sumatrana subsp. chinensis', 'Taxus baccata var. chinensis', 'Taxus cuspidata var. chinensis']"
+Taxus cuspidata,Taxus,cuspidata,Taxaceae,Cupressales,AM,FRED4,"['Taxus baccata var. cuspidata', 'Taxus baccata subsp. cuspidata']"
+Terminalia amazonia,Terminalia,amazonia,Combretaceae,Myrtales,AM,FRED4,['Chuncoa amazonia']
+Ternstroemia coriacea,Ternstroemia,coriacea,Pentaphylacaceae,Ericales,AM,FRED4,['Taonabo coriacea']
+Tetractomia tetrandra,Tetractomia,tetrandra,Rutaceae,Sapindales,AM,FRED4,['Melicope tetrandra']
+Tetrapilus roseus,Tetrapilus,roseus,Oleaceae,Lamiales,AM,FRED4,['Olea rosea']
+Teucrium chamaedrys,Teucrium,chamaedrys,Lamiaceae,Lamiales,AM,FRED4,
+Teucrium charidemi,Teucrium,charidemi,Lamiaceae,Lamiales,,,
+Teucrium fruticans,Teucrium,fruticans,Lamiaceae,Lamiales,AM,FRED4,
+Thalictrum simplex,Thalictrum,simplex,Ranunculaceae,Ranunculales,AM,FRED4,"['Thalictrum angustifolium var. simplex', 'Thalictrum flavum subsp. simplex', 'Thalictrum angustifolium subsp. simplex']"
+Theobroma cacao,Theobroma,cacao,Malvaceae,Malvales,AM,Maherali et. al. 2016,
+Thermopsis rhombifolia,Thermopsis,rhombifolia,Fabaceae,Fabales,AM,FungalRoot,"['Drepilia rhombifolia', 'Thermia rhombifolia', 'Cytisus rhombifolius']"
+Thuja occidentalis,Thuja,occidentalis,Cupressaceae,Cupressales,AM,FRED4,
+Thymelaea hirsuta,Thymelaea,hirsuta,Thymelaeaceae,Malvales,NMAM,FungalRoot,"['Passerina hirsuta', 'Piptochlamys hirsuta', 'Giardia hirsuta', 'Stellera hirsuta', 'Lachnaea hirsuta', 'Chlamydanthus hirsutus']"
+Thymus dolomiticus,Thymus,dolomiticus,Lamiaceae,Lamiales,,,
+Thymus hyemalis,Thymus,hyemalis,Lamiaceae,Lamiales,AM,Maherali et. al. 2016,"['Origanum hyemale', 'Thymus vulgaris var. hyemalis']"
+Thymus mastichina,Thymus,mastichina,Lamiaceae,Lamiales,AM,Maherali et. al. 2016,"['Origanum mastichina', 'Satureja mastichina']"
+Tilia americana,Tilia,americana,Malvaceae,Malvales,EcM,FRED4,
+Tilia amurensis,Tilia,amurensis,Malvaceae,Malvales,EcM,FRED4,['Tilia cordata var. amurensis']
+Tilia cordata,Tilia,cordata,Malvaceae,Malvales,EcM,FRED4,
+Tilia mandshurica,Tilia,mandshurica,Malvaceae,Malvales,EcMAM,FRED4,['Tilia argentea f. mandshurica']
+Tilia mongolica,Tilia,mongolica,Malvaceae,Malvales,EcM,FRED4,
+Tilia oliveri,Tilia,oliveri,Malvaceae,Malvales,EcM,FRED4,
+Tordylium maximum,Tordylium,maximum,Apiaceae,Apiales,,,"['Heracleum tordylium', 'Pastinaca tordylium', 'Pastinaca maxima', 'Caucalis maxima']"
+Torreya californica,Torreya,californica,Taxaceae,Cupressales,AM,FRED4,['Tumion californicum']
+Torreya nucifera,Torreya,nucifera,Taxaceae,Cupressales,AM,FRED4,"['Tumion nuciferum', 'Foetataxus nucifera', 'Taxus nucifera', 'Taxodium nuciferum', 'Caryotaxus nucifera', 'Podocarpus nucifer']"
+Toxicodendron acuminatum,Toxicodendron,acuminatum,Anacardiaceae,Sapindales,AM,FungalRoot,"['Rhus acuminata', 'Toxicodendron succedaneum var. acuminatum', 'Rhus succedanea var. acuminata']"
+Toxicoscordion venenosum,Toxicoscordion,venenosum,Melanthiaceae,Liliales,,,['Zigadenus venenosus']
+Trachelospermum axillare,Trachelospermum,axillare,Apocynaceae,Gentianales,AM,FRED4,
+Tragopogon dubius,Tragopogon,dubius,Asteraceae,Asterales,AM,FRED4,"['Tragopogon major subsp. dubius', 'Tragopogon pratensis subsp. dubius']"
+Trattinnickia lawrancei,Trattinnickia,lawrancei,Burseraceae,Sapindales,,,
+Trichilia septentrionalis,Trichilia,septentrionalis,Meliaceae,Sapindales,,,
+Trifolium angustifolium,Trifolium,angustifolium,Fabaceae,Fabales,AM,FRED4,['Triphylloides angustifolia']
+Trifolium pratense,Trifolium,pratense,Fabaceae,Fabales,AM,FRED4,['Lagopus pratensis']
+Trifolium purpureum,Trifolium,purpureum,Fabaceae,Fabales,AM,FRED4,"['Trifolium angustifolium subsp. purpureum', 'Trifolium angustifolium subsp. purpureum']"
+Trifolium repens,Trifolium,repens,Fabaceae,Fabales,EcMAM,FRED4,['Amoria repens']
+Trifolium subterraneum,Trifolium,subterraneum,Fabaceae,Fabales,AM,FRED4,['Calycomorphum subterraneum']
+Tristaniopsis elliptica,Tristaniopsis,elliptica,Myrtaceae,Myrtales,EcMAM,FRED4,['Tristania elliptica']
+Tristaniopsis obovata,Tristaniopsis,obovata,Myrtaceae,Myrtales,EcMAM,FRED4,['Tristania obovata']
+Trymatococcus amazonicus,Trymatococcus,amazonicus,Moraceae,Rosales,AM,FRED4,
+Tsuga canadensis,Tsuga,canadensis,Pinaceae,Pinales,EcM,FRED4,"['Abies curvifolia', 'Pinus canadensis', 'Picea canadensis']"
+Turpinia occidentalis,Turpinia,occidentalis,Staphyleaceae,Crossosomatales,,,"['Staphylea occidentalis', 'Maurocenia occidentalis']"
+Ulex parviflorus,Ulex,parviflorus,Fabaceae,Fabales,AM,Maherali et. al. 2016,
+Ulmus americana,Ulmus,americana,Ulmaceae,Rosales,AM,FRED4,
+Ulmus davidiana,Ulmus,davidiana,Ulmaceae,Rosales,EcMAM,FRED4,
+Ulmus macrocarpa,Ulmus,macrocarpa,Ulmaceae,Rosales,AM,FRED4,
+Ulmus minor,Ulmus,minor,Ulmaceae,Rosales,AM,FRED4,"['Ulmus vulgaris proles minor', 'Ulmus campestris minor', 'Ulmus campestris var. minor', 'Ulmus glabra f. minor']"
+Ulmus pumila,Ulmus,pumila,Ulmaceae,Rosales,AM,FRED4,
+Ulmus rubra,Ulmus,rubra,Ulmaceae,Rosales,AM,FRED4,['Ulmus americana var. rubra']
+Unonopsis rufescens,Unonopsis,rufescens,Annonaceae,Magnoliales,,,['Trigynaea rufescens']
+Vaccinium corymbosum,Vaccinium,corymbosum,Ericaceae,Ericales,ErM,FRED4,['Cyanococcus corymbosus']
+Vaccinium mandarinorum,Vaccinium,mandarinorum,Ericaceae,Ericales,ErM,FRED4,
+Vepris nobilis,Vepris,nobilis,Rutaceae,Sapindales,,,"['Teclea nobilis', 'Toddalia nobilis', 'Cranzia nobilis']"
+Veratrum nigrum,Veratrum,nigrum,Melanthiaceae,Liliales,AM,FRED4,"['Helonias nigra', 'Melanthium nigrum']"
+Verbascum thapsus,Verbascum,thapsus,Scrophulariaceae,Lamiales,AM,FRED4,
+Verbena hastata,Verbena,hastata,Verbenaceae,Lamiales,AM,Maherali et. al. 2016,
+Vernonia fasciculata,Vernonia,fasciculata,Asteraceae,Asterales,AM,Maherali et. al. 2016,['Cacalia fasciculata']
+Veronica persica,Veronica,persica,Plantaginaceae,Lamiales,NMAM,FRED4,['Pocilla persica']
+Veronica spuria,Veronica,spuria,Plantaginaceae,Lamiales,AM,FRED4,"['Veronica foliosa var. spuria', 'Pseudolysimachion spurium']"
+Veronicastrum virginicum,Veronicastrum,virginicum,Plantaginaceae,Lamiales,,,"['Callistachya virginica', 'Paederota virginica', 'Leptandra virginica', 'Veronica virginica']"
+Viburnum dentatum,Viburnum,dentatum,Viburnaceae,Dipsacales,AM,FRED4,
+Viburnum stipitatum,Viburnum,stipitatum,Viburnaceae,Dipsacales,,,
+Viburnum tinus,Viburnum,tinus,Viburnaceae,Dipsacales,AM,FRED4,
+Vicia americana,Vicia,americana,Fabaceae,Fabales,AM,FungalRoot,['Abacosa americana']
+Vicia villosa,Vicia,villosa,Fabaceae,Fabales,AM,Maherali et. al. 2016,
+Viola adunca,Viola,adunca,Violaceae,Malpighiales,AM,FRED4,['Viola canina var. adunca']
+Vitex lucens,Vitex,lucens,Lamiaceae,Lamiales,AM,FRED4,
+Vitis amurensis,Vitis,amurensis,Vitaceae,Vitales,AM,FRED4,"['Vitis vinifera f. amurensis', 'Vitis vulpina var. amurensis', 'Vitis vinifera var. amurensis']"
+Vitis vinifera,Vitis,vinifera,Vitaceae,Vitales,AM,FRED4,['Cissus vinifera']
+Vitis vulpina,Vitis,vulpina,Vitaceae,Vitales,AM,FRED4,"['Vitis vinifera var. vulpina', 'Vitis cordifolia var. vulpina']"
+Weinmannia elliptica,Weinmannia,elliptica,Cunoniaceae,Oxalidales,,,['Windmannia elliptica']
+Weinmannia fagaroides,Weinmannia,fagaroides,Cunoniaceae,Oxalidales,,,"['Windmannia fagaroides', 'Weinmannia microphylla var. fagaroides']"
+Weinmannia magnifolia,Weinmannia,magnifolia,Cunoniaceae,Oxalidales,,,
+Weinmannia microphylla,Weinmannia,microphylla,Cunoniaceae,Oxalidales,,,
+Weinmannia ovata,Weinmannia,ovata,Cunoniaceae,Oxalidales,,,['Windmannia ovata']
+Weinmannia silvicola,Weinmannia,silvicola,Cunoniaceae,Oxalidales,AM,FRED4,
+Wendlandia uvariifolia,Wendlandia,uvariifolia,Rubiaceae,Gentianales,AM,FRED4,
+Withania frutescens,Withania,frutescens,Solanaceae,Solanales,,,"['Physalis frutescens', 'Hypnoticum frutescens', 'Atropa frutescens']"
+Wurfbainia villosa,Wurfbainia,villosa,Zingiberaceae,Zingiberales,AM,FRED4,"['Cardamomum villosum', 'Elettaria villosa', 'Zingiber villosum', 'Amomum villosum']"
+Xanthisma spinulosum,Xanthisma,spinulosum,Asteraceae,Asterales,AM,FungalRoot,"['Dieteria spinulosa', 'Sideranthus spinulosus', 'Haplopappus spinulosus', 'Amellus spinulosus']"
+Xanthophyllum flavescens,Xanthophyllum,flavescens,Polygalaceae,Fabales,AM,FungalRoot,
+Xanthophyllum tenue,Xanthophyllum,tenue,Polygalaceae,Fabales,AM,FRED4,
+Zabelia biflora,Zabelia,biflora,Caprifoliaceae,Dipsacales,AM,FRED4,['Abelia biflora']
+Zamia lucayana,Zamia,lucayana,Zamiaceae,Cycadales,AM,FRED4,
+Zizia aurea,Zizia,aurea,Apiaceae,Apiales,AM,FungalRoot,"['Smyrnium aureum', 'Sison aureum', 'Carum aureum', 'Thaspium aureum']"
+Zygia inaequalis,Zygia,inaequalis,Fabaceae,Fabales,AM,FRED4,"['Inga inaequalis', 'Pithecellobium inaequale', 'Feuilleea inaequalis', 'Mimosa inaequalis']"
